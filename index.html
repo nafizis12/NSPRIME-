@@ -260,7 +260,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--em)!important;box-sha
 .auth-back{position:absolute;top:15px;left:15px;width:36px;height:36px;background:var(--s2);border:1.5px solid var(--bd);border-radius:10px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--tx2)}
 
 /* ===== WEBSITE LANDING PAGE ===== */
-.land-hero,.land-feat,.land-legacy-theme{display:none}
+
 .prime-site{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:20px 0 74px}
 .prime-nav{position:sticky;top:12px;z-index:190;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 14px 12px 18px;background:color-mix(in srgb,var(--sf) 88%,transparent);border:1px solid var(--bd2);border-radius:18px;backdrop-filter:blur(20px);box-shadow:var(--sh2)}
 .prime-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);font-weight:900;letter-spacing:-.04em;font-size:1.05rem}.prime-brand small{display:block;color:var(--tx2);font-size:.58rem;letter-spacing:.11em;margin-top:1px}.prime-brand .logo-mark{width:36px;height:36px}
@@ -639,80 +639,57 @@ hr{border:none;border-top:1px solid var(--bd);margin:16px 0}
           <p class="prime-lead">Create smart links, finish simple tasks and grow a community—then request your earnings straight to your preferred wallet. Free to join, simple to use.</p>
           <div class="prime-hero-actions"><button class="btn btn-em" onclick="showAuth('register')"><i class="fas fa-rocket"></i> Create free account</button><a class="btn btn-ghost" href="#how"><i class="fas fa-play"></i> See how it works</a></div>
           <div class="prime-proof"><div class="avatar-stack"><span>R</span><span>S</span><span>M</span><span>A</span></div><span>Join <strong>10,000+ members</strong> building their earning routine.</span></div>
-          <div class="hero-quick"><span><i class="fas fa-language"></i> Bangla-friendly guidance</span><span><i class="fas fa-eye"></i> Clear activity tracking</span><span><i class="fas fa-headset"></i> Help when you need it</span></div>
+          <div class="hero-quick"><span><i class="fas fa-language"></i> Bangla-friendly guidance</span><span><i class="fas fa-eye"></i> Clear activity tracking</span><span><i class="fas fa-headset"></i> Help when you need it</span><span><i class="fas fa-money-bill-wave"></i> Daily ৳10 bKash Withdraw</span><span><i class="fas fa-users"></i> 3-Level Referral Commission</span></div>
         </div>
         <div class="prime-preview" aria-label="NS Prime earning dashboard preview"><div class="preview-glow"></div><div class="earn-window"><div class="earn-top"><div class="earn-logo"><b>N</b> NS PRIME</div><span class="earn-live">● LIVE</span></div><div class="earn-balance"><small>Available balance</small><h3>৳ 1,245.00</h3><span class="earn-trend"><i class="fas fa-arrow-trend-up"></i> +৳128.00 this week</span></div><div class="earn-split"><div class="earn-mini"><span>Valid clicks</span><b>1,284</b></div><div class="earn-mini"><span>Task coins</span><b>3,650</b></div></div><div class="earn-activity"><div class="activity-row"><i class="fas fa-link"></i> Smart link reward <b>+৳12.50</b></div><div class="activity-row"><i class="fas fa-coins"></i> Task completed <b>+250 coins</b></div><div class="activity-row"><i class="fas fa-user-plus"></i> Referral bonus <b>+৳8.00</b></div></div></div></div>
       </section>
 
       <section class="metric-strip" aria-label="NS Prime community statistics"><div class="metric"><b id="ls-users">10K+</b><span>Community members</span></div><div class="metric"><b id="ls-paid">৳50L+</b><span>Paid to members</span></div><div class="metric"><b>4.9/5</b><span>Member rating</span></div><div class="metric"><b>24/7</b><span>Support availability</span></div></section>
 
-      <section class="prime-section" id="earn"><div class="section-head"><div class="section-kicker">Multiple earning paths</div><h2>Build your income, your way</h2><p>Choose one path or combine them. Every feature is designed to make your progress clear and manageable.</p></div><div class="earning-grid"><article class="earning-card"><div class="earn-icon"><i class="fas fa-link"></i></div><h3>Smart Links</h3><p>Create a shareable link and earn from eligible traffic tracked in your dashboard.</p><a href="#how">Explore links <i class="fas fa-arrow-right"></i></a></article><article class="earning-card"><div class="earn-icon"><i class="fas fa-list-check"></i></div><h3>Simple Tasks</h3><p>Complete listed activities, collect coins, then convert them to your wallet balance.</p><a href="#how">Explore tasks <i class="fas fa-arrow-right"></i></a></article><article class="earning-card"><div class="earn-icon"><i class="fas fa-users"></i></div><h3>Referral Rewards</h3><p>Invite people you know and receive a 10% commission on their verified earnings.</p><a href="#how">Explore referrals <i class="fas fa-arrow-right"></i></a></article><article class="earning-card"><div class="earn-icon"><i class="fas fa-crown"></i></div><h3>VIP Progress</h3><p>Stay active, move through tiers and unlock extra recognition as you grow.</p><a href="#how">Explore levels <i class="fas fa-arrow-right"></i></a></article></div></section>
-
+      <section class="prime-section" id="earn"><div class="section-head"><div class="section-kicker">Multiple earning paths</div><h2>Build your income, your way</h2><p>Choose one path or combine them. Every feature is designed to make your progress clear and manageable.</p></div><div class="earning-grid"><article class="earning-card"><div class="earn-icon"><i class="fas fa-link"></i></div><h3>Smart Links</h3><p>Create a shareable link and earn from eligible traffic tracked in your dashboard.</p><a href="#how">Explore links <i class="fas fa-arrow-right"></i></a></article><article class="earning-card"><div class="earn-icon"><i class="fas fa-list-check"></i></div><h3>Simple Tasks</h3><p>Complete listed activities, collect coins, then convert them to your wallet balance.</p><a href="#how">Explore tasks <i class="fas fa-arrow-right"></i></a></article><article class="earning-card"><div class="earn-icon"><i class="fas fa-users"></i></div><h3>Referral Rewards</h3><p>Invite people and earn 3-level commission — 10%, 5% and 2% — on your whole team's earnings.</p><a href="#how">Explore referrals <i class="fas fa-arrow-right"></i></a></article><article class="earning-card"><div class="earn-icon"><i class="fas fa-crown"></i></div><h3>VIP Progress</h3><p>Stay active, move through tiers and unlock extra recognition as you grow.</p><a href="#how">Explore levels <i class="fas fa-arrow-right"></i></a></article></div></section>
+      <section class="prime-section" id="details"><div class="section-head"><div class="section-kicker">সব হিসাব পরিষ্কার</div><h2>কীভাবে, কত আয় করবেন — সব এখানে</h2><p>কোনো লুকানো শর্ত নেই। প্রতিটা আয়ের উপায়, কত পাবেন আর কীভাবে পাবেন — আগেই জেনে নিন।</p></div>
+      <div class="lp-grid">
+        <article class="lp-card"><div class="earn-icon"><i class="fas fa-list-check"></i></div><h3>✅ সহজ Task</h3><p>Telegram/WhatsApp/Facebook এর ছোট ছোট কাজ করুন, submit করুন। Admin check করে coin দেবে।</p><b class="lp-get">পাবেন: প্রতি task এ fixed coin</b></article>
+        <article class="lp-card"><div class="earn-icon"><i class="fas fa-link"></i></div><h3>🔗 Smart Link</h3><p>আপনার নিজের link বানিয়ে share করুন। Link এ আসা traffic অনুযায়ী আয় dashboard এ জমা হবে।</p><b class="lp-get">পাবেন: প্রতি valid click এ আয়</b></article>
+        <article class="lp-card"><div class="earn-icon"><i class="fas fa-video"></i></div><h3>🎬 Video Views</h3><p>NS PRIME নিয়ে TikTok/Facebook/YouTube এ video বানান, link submit করুন। Views বাড়লেই coin।</p><b class="lp-get">পাবেন: প্রতি 1,000 views = 50 coin</b></article>
+        <article class="lp-card"><div class="earn-icon"><i class="fas fa-gift"></i></div><h3>🎁 Daily Bonus</h3><p>প্রতিদিন Lucky Spin, Quiz আর Happy Hour থেকে ফ্রি coin। প্রতি ৫টা task এ Scratch Card।</p><b class="lp-get">পাবেন: প্রতিদিন ফ্রি coin</b></article>
+        <article class="lp-card"><div class="earn-icon"><i class="fas fa-graduation-cap"></i></div><h3>🎓 Course Affiliate</h3><p>NS IT Academy র course এ কাউকে ভর্তি করান — sale verify হলেই বড় commission। নিজে কিনলেও coin ছাড়!</p><b class="lp-get">পাবেন: প্রতি sale এ ৳500 পর্যন্ত</b></article>
+        <article class="lp-card"><div class="earn-icon"><i class="fas fa-coins"></i></div><h3>🪙 Coin → টাকা</h3><p>সব আয় প্রথমে coin হিসেবে জমে। Wallet থেকে যেকোনো সময় টাকায় convert করুন।</p><b class="lp-get">Rate: 100 coin = ৳1</b></article>
+      </div>
+      <div class="lp-comm"><h3>👥 Referral Commission — 3 Level পর্যন্ত</h3><p>বন্ধুদের invite করুন। তারা আয় করলেই আপনি commission পাবেন — সরাসরি আপনার balance এ, notification সহ।</p>
+      <div class="lp-table"><div class="lp-tr lp-th"><span>Level</span><span>কারা</span><span>Commission</span></div>
+      <div class="lp-tr"><span><b>Level 1</b></span><span>আপনি যাদের সরাসরি invite করেছেন</span><span class="lp-pct">10%</span></div>
+      <div class="lp-tr"><span><b>Level 2</b></span><span>তারা যাদের invite করেছে</span><span class="lp-pct">5%</span></div>
+      <div class="lp-tr"><span><b>Level 3</b></span><span>তার পরের level</span><span class="lp-pct">2%</span></div></div>
+      <p class="lp-note">উদাহরণ: আপনার টিম মিলে ৳10,000 আয় করলে আপনি level অনুযায়ী শত শত টাকা commission পেতে পারেন — নিজে কোনো কাজ না করেই!</p></div>
+      </section>
       <section class="prime-section"><div class="dashboard-tour"><div class="tour-intro"><div class="section-kicker">One account. Full clarity.</div><h2>Your earning workspace, not just another app.</h2><p>NS PRIME keeps the important details together, so you always know what you have done, what is pending and what comes next.</p><div class="tour-points"><div class="tour-point"><b>01</b> Activity and earnings in one view</div><div class="tour-point"><b>02</b> Wallet balance and payout history</div><div class="tour-point"><b>03</b> Referral progress without guesswork</div></div></div><div class="tour-grid"><article class="tour-card"><div class="tour-icon"><i class="fas fa-chart-line"></i></div><h3>Progress overview</h3><p>See clicks, completed tasks and coins without switching screens.</p></article><article class="tour-card"><div class="tour-icon"><i class="fas fa-wallet"></i></div><h3>Wallet centre</h3><p>Keep your payment method, balance and withdrawal status in one place.</p></article><article class="tour-card wide"><div class="tour-icon"><i class="fas fa-bell"></i></div><div><h3>Useful updates, at the right time</h3><p>Get notices for task status, referral activity and payout requests.</p></div><span class="tour-meta">● UPDATES</span></article></div></div></section>
 
-      <section class="prime-section" id="how"><div class="steps-area"><div class="steps-copy"><div class="section-kicker">Designed for simplicity</div><h2>From signup to payout in three clear steps.</h2><p>No confusing setup. Your personal dashboard keeps tasks, clicks, coins, referrals and withdrawals in one place.</p><div class="trust-badges"><div class="trust-badge"><i class="fas fa-check-circle" style="color:var(--em)"></i> Free registration</div><div class="trust-badge"><i class="fas fa-bolt" style="color:var(--gd)"></i> Fast activation</div></div></div><div class="step-list"><div class="step"><span class="step-number">01</span><div><h3>Create your account</h3><p>Register with your basic details and access your personal earning dashboard.</p></div></div><div class="step"><span class="step-number">02</span><div><h3>Choose an earning activity</h3><p>Share Smart Links, complete tasks or invite friends—follow the clear in-app guidance.</p></div></div><div class="step"><span class="step-number">03</span><div><h3>Track and request payout</h3><p>See your balance in real time and request withdrawal once you meet the minimum amount.</p></div></div></div></div></section>
+      <section class="prime-section" id="how"><div class="steps-area"><div class="steps-copy"><div class="section-kicker">Designed for simplicity</div><h2>From signup to payout in three clear steps.</h2><p>No confusing setup. Your personal dashboard keeps tasks, clicks, coins, referrals and withdrawals in one place.</p><div class="trust-badges"><div class="trust-badge"><i class="fas fa-check-circle" style="color:var(--em)"></i> Free registration</div><div class="trust-badge"><i class="fas fa-bolt" style="color:var(--gd)"></i> Fast activation</div><div class="trust-badge"><i class="fas fa-money-bill-wave" style="color:var(--em)"></i> Daily ৳10 Withdraw</div></div></div><div class="step-list"><div class="step"><span class="step-number">01</span><div><h3>Create your account</h3><p>Register with your basic details and access your personal earning dashboard.</p></div></div><div class="step"><span class="step-number">02</span><div><h3>Choose an earning activity</h3><p>Share Smart Links, complete tasks or invite friends—follow the clear in-app guidance.</p></div></div><div class="step"><span class="step-number">03</span><div><h3>Track and request payout</h3><p>See your balance in real time and request withdrawal once you meet the minimum amount.</p></div></div></div></div></section>
 
       <section class="prime-section" id="security"><div class="section-head"><div class="section-kicker">Built around trust</div><h2>Everything you need, clearly explained</h2><p>We make the earning process, account rules and withdrawal information easy to find before you start.</p></div><div class="trust-grid"><article class="trust-panel"><h3><i class="fas fa-shield-halved" style="color:var(--em);margin-right:8px"></i>Your account, protected</h3><p>NS PRIME uses secure sign-in and keeps your earning information in a private account dashboard.</p><div class="trust-checks"><div class="trust-check"><i class="fas fa-check"></i> Secure account access</div><div class="trust-check"><i class="fas fa-check"></i> Transparent activity history</div><div class="trust-check"><i class="fas fa-check"></i> Clear withdrawal status</div><div class="trust-check"><i class="fas fa-check"></i> Dedicated support channel</div></div></article><article class="payment-panel"><h3>Withdrawal options</h3><p>Set up your payment details once, view your request history, and follow the minimum and schedule shown inside your wallet.</p><div class="payment-brands"><div class="pay-brand">bKash</div><div class="pay-brand">Nagad</div><div class="pay-brand">Rocket</div><div class="pay-brand">USDT</div></div></article></div></section>
 
-      <section class="prime-section" id="faq"><div class="section-head"><div class="section-kicker">Questions, answered</div><h2>Good to know before you begin</h2></div><div class="faq-wrap"><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Is it free to create an NS PRIME account? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Yes. Account creation and platform access are free. You can review the current earning activities from your dashboard after signing up.</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">How do Smart Links and tasks earn rewards? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Each activity has its own eligibility rules. Your dashboard records verified progress, rewards and available balance so you can follow your earnings clearly.</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">When can I request a withdrawal? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Once your balance reaches the stated minimum, request a payout from Wallet. The app shows the available schedule and the status of each request.</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">How does the referral reward work? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Share your unique referral code. When a referred member completes verified earning activity, you can receive the published referral commission.</div></div></div></section>
+      <section class="prime-section" id="payout"><div class="section-head"><div class="section-kicker">টাকা তোলা</div><h2>প্রতিদিন ৳10 — সরাসরি bKash এ</h2><p>আমাদের সবচেয়ে বড় সুবিধা: বড় অঙ্কের জন্য অপেক্ষা নয়। মাত্র ৳10 হলেই প্রতিদিন টাকা তুলুন।</p></div>
+      <div class="lp-grid">
+        <article class="lp-card"><div class="earn-icon"><i class="fas fa-bolt"></i></div><h3>⚡ Daily ৳10</h3><p>Balance ৳10 হলেই প্রতিদিন একবার bKash এ withdraw request করুন। পরের দিন আবার!</p><b class="lp-get">Minimum: মাত্র ৳10</b></article>
+        <article class="lp-card"><div class="earn-icon"><i class="fas fa-calendar-check"></i></div><h3>📅 Full Balance</h3><p>পুরো balance একসাথে তুলতে চাইলে প্রতি মাসের <b>6 ও 20 তারিখ</b> full withdraw খোলা থাকে।</p><b class="lp-get">মাসে ২ বার full payout</b></article>
+        <article class="lp-card"><div class="earn-icon"><i class="fas fa-wallet"></i></div><h3>💳 Payment Methods</h3><p>bKash, Nagad, Rocket আর USDT — আপনার পছন্দের method এ টাকা নিন।</p><b class="lp-get">bKash • Nagad • Rocket • USDT</b></article>
+      </div>
+      <div class="lp-comm"><h3>📝 টাকা তোলার ৪ ধাপ</h3>
+      <div class="lp-steps"><div class="lp-step"><span>1</span><p><b>Wallet এ যান</b><br>নিচের মেনু থেকে Wallet চাপুন</p></div><div class="lp-step"><span>2</span><p><b>bKash নম্বর সেভ করুন</b><br>একবার সেভ করলেই হবে</p></div><div class="lp-step"><span>3</span><p><b>Request ৳10 চাপুন</b><br>সাথে সাথে request যাবে</p></div><div class="lp-step"><span>4</span><p><b>Status দেখুন</b><br>Paid হলেই টাকা আপনার নম্বরে</p></div></div></div>
+      </section>
+      <section class="prime-section" id="proofwall"><div class="section-head"><div class="section-kicker">Live Proof</div><h2>আসল মানুষ, আসল withdraw 💸</h2><p>প্রতিদিন user রা NS PRIME থেকে bKash এ টাকা তুলছেন — সর্বশেষ withdraw গুলো:</p></div>
+      <div class="vp-proof-grid" id="vp-proof-wall"></div></section>
+      <section class="prime-section" id="faq"><div class="section-head"><div class="section-kicker">Questions, answered</div><h2>Good to know before you begin</h2></div><div class="faq-wrap"><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Is it free to create an NS PRIME account? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Yes. Account creation and platform access are free. You can review the current earning activities from your dashboard after signing up.</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">How do Smart Links and tasks earn rewards? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Each activity has its own eligibility rules. Your dashboard records verified progress, rewards and available balance so you can follow your earnings clearly.</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">When can I request a withdrawal? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Once your balance reaches the stated minimum, request a payout from Wallet. The app shows the available schedule and the status of each request.</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">How does the referral reward work? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Share your unique referral code. When a referred member completes verified earning activity, you receive 3-level commission — 10% from Level 1, 5% from Level 2 and 2% from Level 3 earnings.</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Coin কি? টাকায় কিভাবে নেব? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Coin হলো NS PRIME এর পয়েন্ট — 100 coin = ৳1। Task, Spin, Quiz থেকে coin পাবেন। Wallet পেজ থেকে coin convert করলেই তা balance এ টাকা হয়ে যাবে, তারপর withdraw করতে পারবেন।</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">আমি কি সত্যিই প্রতিদিন টাকা তুলতে পারব? <i class="fas fa-chevron-down"></i></div><div class="faq-a">হ্যাঁ। আপনার balance ৳10 বা বেশি হলেই প্রতিদিন একবার ৳10 bKash এ তুলতে পারবেন। আর পুরো balance তুলতে পারবেন প্রতি মাসের 6 ও 20 তারিখে।</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Commission কখন, কিভাবে পাব? <i class="fas fa-chevron-down"></i></div><div class="faq-a">আপনার টিমের কেউ আয় করলেই commission অটোমেটিক আপনার balance এ জমা হবে এবং সাথে সাথে notification পাবেন। Level 1 থেকে 10%, Level 2 থেকে 5%, Level 3 থেকে 2%।</div></div><div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">নতুনদের জন্য কোথা থেকে শুরু করব? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Account খুললেই Home পেজে "Start Here" ধাপগুলো দেখতে পাবেন — প্রথম task, প্রথম আয়, প্রথম withdraw পর্যন্ত সব গাইড করা আছে। এছাড়া app এর ভেতরে ❓ Guide বাটনে পুরো নির্দেশনা বাংলায় দেওয়া আছে।</div></div></div></section>
 
       <section class="prime-cta"><div class="eyebrow"><i class="fas fa-sparkles"></i> Start at your own pace</div><h2>Make today’s spare time count.</h2><p>Create a free NS PRIME account, choose an activity, and keep your progress in one simple dashboard.</p><button class="btn btn-em" onclick="showAuth('register')" style="padding:16px 28px"><i class="fas fa-rocket"></i> Start earning free</button></section>
     </main>
     <footer class="prime-footer"><div>© 2026 NS PRIME. Earn smart. Stay informed.</div><div><button onclick="openTrust('about')">About</button><button onclick="openTrust('terms')">Terms</button><button onclick="openTrust('privacy')">Privacy</button></div></footer>
   </div>
 
-  <div class="land-hero">
-    <div class="land-badge"><span class="live-dot"></span> #1 Earning Platform in Bangladesh</div>
-    <h1 class="land-h1">Earn Real Money<br><span class="grad">Every Single Day</span></h1>
-    <p class="land-sub">Share unique links, complete tasks to earn coins, refer friends — get paid directly to bKash. Zero investment. 100% Free. Trusted by 10,000+ earners.</p>
-    <div class="land-actions">
-      <button class="btn btn-em" onclick="showAuth('register')" style="padding:16px 34px;font-size:.96rem"><i class="fas fa-rocket"></i>Start Earning Free</button>
-      <button class="btn btn-ghost" onclick="showAuth('login')" style="padding:16px 24px"><i class="fas fa-sign-in-alt"></i>Login</button>
-    </div>
-    <div class="land-stats">
-      <div class="ls-item"><span class="ls-val" id="ls-users">10K+</span><span class="ls-lbl">Active Earners</span></div>
-      <div class="ls-item"><span class="ls-val" id="ls-paid">৳50L+</span><span class="ls-lbl">Total Paid Out</span></div>
-      <div class="ls-item"><span class="ls-val">4.9⭐</span><span class="ls-lbl">User Rating</span></div>
-    </div>
-  </div>
+  
 
-  <div class="land-feat">
-    <div class="trust-badges">
-      <div class="trust-badge"><i class="fas fa-shield-halved" style="color:var(--em)"></i>SSL Secured</div>
-      <div class="trust-badge"><i class="fas fa-money-bill-wave" style="color:var(--gd)"></i>Verified Payments</div>
-      <div class="trust-badge"><i class="fas fa-users" style="color:var(--bl)"></i>10K+ Users</div>
-      <div class="trust-badge"><i class="fas fa-headset" style="color:var(--cn)"></i>24/7 Support</div>
-    </div>
-
-    <h2 style="font-size:1.15rem;font-weight:900;text-align:center;margin-bottom:16px;letter-spacing:-.02em">How You Earn</h2>
-    <div class="feat-grid">
-      <div class="feat-card"><span class="feat-ico">🔗</span><div class="feat-name">Smart Links</div><div class="feat-desc">Generate links & share. Every valid click earns money via CPM system</div></div>
-      <div class="feat-card"><span class="feat-ico">🪙</span><div class="feat-name">Tasks → Coins</div><div class="feat-desc">Complete tasks, collect coins, convert to ৳ anytime in Wallet</div></div>
-      <div class="feat-card"><span class="feat-ico">👥</span><div class="feat-name">Refer Friends</div><div class="feat-desc">Earn 10% commission on every referral's earnings — forever</div></div>
-      <div class="feat-card"><span class="feat-ico">👑</span><div class="feat-name">VIP Rewards</div><div class="feat-desc">Level up Bronze→Diamond and unlock exclusive earning perks</div></div>
-    </div>
-
-    <div style="background:var(--s2);border:1.5px solid var(--bd);border-radius:var(--r);padding:18px;margin-bottom:20px">
-      <div style="text-align:center;font-size:.78rem;font-weight:800;color:var(--tx2);text-transform:uppercase;letter-spacing:.05em;margin-bottom:13px">Supported Payment Methods</div>
-      <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap">
-        <div style="background:linear-gradient(135deg,rgba(232,39,122,.12),rgba(194,24,91,.08));border:1.5px solid rgba(232,39,122,.2);border-radius:10px;padding:10px 16px;font-weight:800;font-size:.86rem;color:#E8277A">bKash</div>
-        <div style="background:rgba(245,200,66,.08);border:1.5px solid rgba(245,200,66,.2);border-radius:10px;padding:10px 16px;font-weight:800;font-size:.86rem;color:var(--gd)">Nagad</div>
-        <div style="background:rgba(79,142,247,.08);border:1.5px solid rgba(79,142,247,.2);border-radius:10px;padding:10px 16px;font-weight:800;font-size:.86rem;color:var(--bl)">Rocket</div>
-        <div style="background:var(--emb);border:1.5px solid var(--embd);border-radius:10px;padding:10px 16px;font-weight:800;font-size:.86rem;color:var(--em)">USDT</div>
-      </div>
-    </div>
-
-    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">How much can I earn daily? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Earn ৳10 daily via bKash payout plus link click earnings, task coins, and referral commissions. No fixed cap — the more you share, the more you earn!</div></div>
-    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">How do Smart Links work? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Generate a unique monetized link, share it on Facebook, WhatsApp, or Telegram. Every valid click earns money automatically added to your balance!</div></div>
-    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">When do I get paid? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Daily ৳10 payout every 24 hours. Full balance withdrawals available on 6th & 20th of every month. Minimum withdrawal is ৳10.</div></div>
-    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Is NS PRIME 100% free? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Yes! Completely free to join and use. No investment, no hidden fees, no subscription. Sign up and start earning immediately.</div></div>
-    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Is my money safe with NS PRIME? <i class="fas fa-chevron-down"></i></div><div class="faq-a">Your data and balance are secured by Firebase (Google), SSL encryption, and we have 10,000+ happy users who receive payments daily.</div></div>
-
-    <div style="text-align:center;margin-top:24px;padding-bottom:40px">
-      <button class="btn btn-em" onclick="showAuth('register')" style="padding:16px 42px;font-size:.96rem"><i class="fas fa-rocket"></i>Join Free & Start Earning Now</button>
-      <p style="font-size:.74rem;color:var(--tx3);margin-top:10px">✅ No investment required &nbsp;·&nbsp; ✅ Instant activation</p>
-    </div>
-  </div>
+  
 </div>
 
 <!-- APP -->
@@ -720,10 +697,10 @@ hr{border:none;border-top:1px solid var(--bd);margin:16px 0}
   <div id="app-ticker" class="ticker-wrap">
     <div class="ticker-inner" id="app-ticker-inner">
       <div class="ticker-item"><i class="fas fa-bolt"></i>Complete tasks to earn coins!</div>
-      <div class="ticker-item"><i class="fas fa-users"></i>Refer friends for 10% commission forever!</div>
+      <div class="ticker-item"><i class="fas fa-money-bill-wave"></i>💸 Daily ৳10 bKash withdraw — প্রতিদিন টাকা তুলুন!</div>
       <div class="ticker-item"><i class="fas fa-coins"></i>Convert coins to ৳ in Wallet anytime</div>
       <div class="ticker-item"><i class="fas fa-bolt"></i>Complete tasks to earn coins!</div>
-      <div class="ticker-item"><i class="fas fa-users"></i>Refer friends for 10% commission forever!</div>
+      <div class="ticker-item"><i class="fas fa-users"></i>Refer friends — earn 3-level commission forever!</div>
       <div class="ticker-item"><i class="fas fa-coins"></i>Convert coins to ৳ in Wallet anytime</div>
     </div>
   </div>
@@ -1117,7 +1094,7 @@ hr{border:none;border-top:1px solid var(--bd);margin:16px 0}
 
     <!-- REFER -->
     <section id="sec-refer" class="sec">
-      <div class="app-page-title"><div><h1>Grow your community</h1><p>Share your code and follow referral progress clearly.</p></div><span class="page-status">10% commission</span></div>
+      <div class="app-page-title"><div><h1>Grow your community</h1><p>Share your code and follow referral progress clearly.</p></div><span class="page-status">3-Level Commission</span></div>
       <div class="card" style="padding:15px;margin-bottom:12px;border:1px solid var(--gdbd);background:linear-gradient(135deg,var(--gdb),transparent)">
         <div style="font-weight:900;font-size:.95rem;margin-bottom:10px">🔗 Your two referral codes</div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
@@ -2635,9 +2612,9 @@ if(urlRef){const rc=$("rg-code");if(rc)rc.value=urlRef;}
 </script>
 <!-- NS PRIME additive gamification and admin module -->
 <style>
-#nsp-gamify{margin:14px 0}.nsp-g-card{background:linear-gradient(145deg,rgba(0,229,160,.12),var(--s2));border:1px solid var(--embd);border-radius:var(--r);padding:16px;margin-bottom:12px}.nsp-g-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.nsp-g-title h3{font-size:.95rem;margin:0}.nsp-g-item{padding:12px 0;border-top:1px solid var(--bd)}.nsp-g-item:first-of-type{border-top:0}.nsp-g-item h4{font-size:.85rem;margin:0 0 4px}.nsp-g-item p{font-size:.75rem;line-height:1.5;color:var(--tx2);margin:0 0 8px}.nsp-g-line{display:flex;justify-content:space-between;align-items:center;gap:10px}.nsp-g-prog{height:7px;border-radius:10px;background:var(--s3);overflow:hidden;margin:7px 0}.nsp-g-prog b{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,var(--em),var(--gd))}.nsp-g-btn{border:0;border-radius:9px;padding:8px 11px;background:linear-gradient(135deg,var(--em),#00C882);color:#001A0C;font:700 .73rem var(--f);cursor:pointer;white-space:nowrap}.nsp-g-btn:disabled{opacity:.5;cursor:not-allowed}.nsp-g-admin{display:none}.nsp-admin .nsp-g-admin{display:block}.nsp-admin-fab{position:fixed;right:17px;bottom:calc(var(--nav-h) + 18px);z-index:210;background:linear-gradient(135deg,var(--gd),#F59E0B);color:#1A0A00;border:0;border-radius:100px;padding:12px 15px;font:800 .78rem var(--f);box-shadow:0 8px 25px rgba(245,200,66,.25);cursor:pointer}.nsp-admin-panel{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.72);backdrop-filter:blur(5px);display:none;align-items:flex-end;justify-content:center}.nsp-admin-panel.open{display:flex}.nsp-admin-sheet{width:min(720px,100%);max-height:92vh;overflow:auto;background:var(--bg2);border:1px solid var(--bd2);border-radius:24px 24px 0 0;padding:20px}.nsp-admin-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.nsp-admin-head h2{font-size:1.1rem;margin:0}.nsp-admin-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.nsp-admin-box{background:var(--s2);border:1px solid var(--bd);border-radius:13px;padding:13px}.nsp-admin-box h3{font-size:.85rem;margin:0 0 9px}.nsp-admin-row{font-size:.75rem;padding:8px 0;border-top:1px solid var(--bd);display:flex;justify-content:space-between;gap:8px}.nsp-admin-row:first-of-type{border-top:0}.nsp-admin-row button{font:700 .68rem var(--f);border:1px solid var(--bd2);border-radius:7px;background:var(--s3);color:var(--tx);padding:4px 7px;cursor:pointer}.nsp-form{margin-top:14px;padding:14px;background:var(--s2);border:1px solid var(--bd);border-radius:13px}.nsp-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.nsp-form input,.nsp-form select,.nsp-form textarea{font-size:.78rem!important;padding:10px!important}.nsp-form textarea{min-height:70px}.nsp-activity{position:fixed;right:15px;top:85px;z-index:150;max-width:280px;padding:11px 13px;background:var(--bg3);border:1px solid var(--embd);border-radius:12px;box-shadow:var(--sh);font-size:.75rem;transform:translateX(130%);transition:transform .5s}.nsp-activity.show{transform:translateX(0)}.nsp-activity b{display:block;color:var(--em);margin-bottom:2px}@media(max-width:520px){.nsp-admin-grid,.nsp-form-grid{grid-template-columns:1fr}.nsp-admin-fab{bottom:calc(var(--nav-h) + 12px)}}
+#nsp-gamify{margin:14px 0}.nsp-g-card{background:linear-gradient(145deg,rgba(0,229,160,.12),var(--s2));border:1px solid var(--embd);border-radius:var(--r);padding:16px;margin-bottom:12px}.nsp-g-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.nsp-g-title h3{font-size:.95rem;margin:0}.nsp-g-item{padding:12px 0;border-top:1px solid var(--bd)}.nsp-g-item:first-of-type{border-top:0}.nsp-g-item h4{font-size:.85rem;margin:0 0 4px}.nsp-g-item p{font-size:.75rem;line-height:1.5;color:var(--tx2);margin:0 0 8px}.nsp-g-line{display:flex;justify-content:space-between;align-items:center;gap:10px}.nsp-g-prog{height:7px;border-radius:10px;background:var(--s3);overflow:hidden;margin:7px 0}.nsp-g-prog b{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,var(--em),var(--gd))}.nsp-g-btn{border:0;border-radius:9px;padding:8px 11px;background:linear-gradient(135deg,var(--em),#00C882);color:#001A0C;font:700 .73rem var(--f);cursor:pointer;white-space:nowrap}.nsp-g-btn:disabled{opacity:.5;cursor:not-allowed}.nsp-g-admin{display:none}.nsp-admin .nsp-g-admin{display:block}.nsp-admin-fab{position:fixed;right:17px;bottom:calc(var(--nav-h) + 18px);z-index:210;background:linear-gradient(135deg,var(--gd),#F59E0B);color:#1A0A00;border:0;border-radius:100px;padding:12px 15px;font:800 .78rem var(--f);box-shadow:0 8px 25px rgba(245,200,66,.25);cursor:pointer}.nsp-admin-panel{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.72);backdrop-filter:blur(5px);display:none;align-items:flex-end;justify-content:center}.nsp-admin-panel.open{display:flex}.nsp-admin-sheet{width:min(720px,100%);max-height:92vh;overflow:auto;background:var(--bg2);border:1px solid var(--bd2);border-radius:24px 24px 0 0;padding:20px}.nsp-admin-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.nsp-admin-head h2{font-size:1.1rem;margin:0}.nsp-admin-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.nsp-admin-box{background:var(--s2);border:1px solid var(--bd);border-radius:13px;padding:13px}.nsp-admin-box h3{font-size:.85rem;margin:0 0 9px}.nsp-admin-row{font-size:.75rem;padding:8px 0;border-top:1px solid var(--bd);display:flex;justify-content:space-between;gap:8px}.nsp-admin-row:first-of-type{border-top:0}.nsp-admin-row button{font:700 .68rem var(--f);border:1px solid var(--bd2);border-radius:7px;background:var(--s3);color:var(--tx);padding:4px 7px;cursor:pointer}.nsp-form{margin-top:14px;padding:14px;background:var(--s2);border:1px solid var(--bd);border-radius:13px}.nsp-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.nsp-form input,.nsp-form select,.nsp-form textarea{font-size:.78rem!important;padding:10px!important}.nsp-form textarea{min-height:70px}@media(max-width:520px){.nsp-admin-grid,.nsp-form-grid{grid-template-columns:1fr}.nsp-admin-fab{bottom:calc(var(--nav-h) + 12px)}}
 </style>
-<div id="nsp-activity" class="nsp-activity"><b>● Live activity</b><span></span></div>
+
 <button id="nsp-admin-fab" class="nsp-admin-fab nsp-g-admin">⚙ Admin Control</button>
 <div id="nsp-admin-panel" class="nsp-admin-panel"><div class="nsp-admin-sheet"><div class="nsp-admin-head"><h2>⚙ NS PRIME Admin Control</h2><button class="icon-btn" id="nsp-admin-close">×</button></div><p style="font-size:.76rem;color:var(--tx2);line-height:1.55;margin:0 0 13px">Daily Mission, Referral Quest, Weekly Challenge ও Squad rules এখান থেকে পরিবর্তন করুন।</p><div id="nsp-admin-lists" class="nsp-admin-grid"></div><form id="nsp-admin-form" class="nsp-form"><b style="font-size:.82rem">New / Edit campaign</b><input type="hidden" name="id"><div class="nsp-form-grid" style="margin-top:10px"><div class="form-group"><label>System</label><select name="kind"><option value="missions">Daily Mission</option><option value="quests">Referral Quest</option><option value="challenges">Weekly Challenge</option></select></div><div class="form-group"><label>Progress source</label><select name="metric"><option value="checkin">Daily check-in</option><option value="tasksDone">Tasks completed</option><option value="teamSize">Active referrals</option><option value="share">Smart link share</option></select></div></div><div class="form-group"><label>Title</label><input name="title" required placeholder="e.g. Complete 2 tasks"></div><div class="form-group"><label>Description</label><textarea name="description" required placeholder="Explain what the member needs to do"></textarea></div><div class="nsp-form-grid"><div class="form-group"><label>Target</label><input name="target" type="number" min="1" value="1" required></div><div class="form-group"><label>Coin reward</label><input name="reward" type="number" min="0" value="20" required></div></div><button class="btn btn-em" type="submit" style="width:100%;padding:12px">Save campaign</button></form><div class="nsp-form" style="margin-top:10px"><b style="font-size:.82rem">Squad rules</b><div class="nsp-form-grid" style="margin-top:10px"><div class="form-group"><label>Max members</label><input id="nsp-max-members" type="number" min="2" max="30"></div><div class="form-group"><label>Weekly XP target</label><input id="nsp-week-target" type="number" min="10"></div></div><button class="btn btn-gold" id="nsp-save-rules" style="width:100%;padding:12px">Save squad rules</button></div></div></div>
 <script type="module">
@@ -2648,20 +2625,14 @@ const GC={apiKey:"AIzaSyCU2RfLeclEyyxzEActtl5ks1P_NPvATOE",authDomain:"ns-prime-
 const ga=getApps()[0]||initializeApp(GC),gAuth=getAuth(ga),gdb=getFirestore(ga),G=id=>document.getElementById(id);let gu=null,gud={},gConfig={maxMembers:5,weekTarget:100},gData={missions:[],quests:[],challenges:[]},gProgress={},gCommissions=[],gUnsubs=[];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));const say=(m,t="ok")=>window.toast?window.toast(m,t):alert(m);const day=()=>new Date().toISOString().slice(0,10);const isAdmin=()=>gud.role==="admin"||gud.isAdmin===true;
 function seed(){return Promise.all([setDoc(doc(gdb,"gamification_settings","main"),{maxMembers:5,weekTarget:100},{merge:true}),getDocs(query(collection(gdb,"gamification_missions"),limit(1))).then(s=>{if(!s.empty)return null;return Promise.all([addDoc(collection(gdb,"gamification_missions"),{kind:"missions",title:"Daily Check-in",description:"Check-in করে আজকের bonus সংগ্রহ করুন।",metric:"checkin",target:1,reward:20,active:true,createdAt:serverTimestamp()}),addDoc(collection(gdb,"gamification_quests"),{kind:"quests",title:"Invite 3 active friends",description:"৩ জন referred member active হলে reward পান।",metric:"teamSize",target:3,reward:200,active:true,createdAt:serverTimestamp()}),addDoc(collection(gdb,"gamification_challenges"),{kind:"challenges",title:"Weekly Task Sprint",description:"৫টি task complete করে weekly bonus নিন।",metric:"tasksDone",target:5,reward:150,active:true,createdAt:serverTimestamp()})])})])}
-function attach(){gUnsubs.forEach(x=>x());gUnsubs=[];[["missions","gamification_missions"],["quests","gamification_quests"],["challenges","gamification_challenges"]].forEach(([k,c])=>gUnsubs.push(onSnapshot(query(collection(gdb,c),where("active","==",true),limit(25)),s=>{gData[k]=s.docs.map(d=>({id:d.id,...d.data()}));renderAll()})));gUnsubs.push(onSnapshot(doc(gdb,"gamification_settings","main"),s=>{if(s.exists())gConfig={...gConfig,...s.data()};renderAll()}));gUnsubs.push(onSnapshot(doc(gdb,"users",gu.uid),s=>{gud=s.data()||{};document.body.classList.toggle("nsp-admin",isAdmin());renderAll();if(isAdmin()){renderAdmin();seed().catch(()=>{})}}));gUnsubs.push(onSnapshot(doc(gdb,"gamification_progress",gu.uid),s=>{gProgress=s.exists()?s.data():{};renderAll()}));gUnsubs.push(onSnapshot(query(collection(gdb,"referral_commissions"),where("recipientId","==",gu.uid),limit(50)),s=>{gCommissions=s.docs.map(d=>({id:d.id,...d.data()}));renderReferralLedger()}))}
+function attach(){gUnsubs.forEach(x=>x());gUnsubs=[];[["missions","gamification_missions"],["quests","gamification_quests"],["challenges","gamification_challenges"]].forEach(([k,c])=>gUnsubs.push(onSnapshot(query(collection(gdb,c),where("active","==",true),limit(25)),s=>{gData[k]=s.docs.map(d=>({id:d.id,...d.data()}));renderAll()})));gUnsubs.push(onSnapshot(doc(gdb,"gamification_settings","main"),s=>{if(s.exists())gConfig={...gConfig,...s.data()};renderAll()}));gUnsubs.push(onSnapshot(doc(gdb,"users",gu.uid),s=>{gud=s.data()||{};document.body.classList.toggle("nsp-admin",isAdmin());renderAll();if(isAdmin()){renderAdmin();seed().catch(()=>{})}}));gUnsubs.push(onSnapshot(doc(gdb,"gamification_progress",gu.uid),s=>{gProgress=s.exists()?s.data():{};renderAll()}))}
 function metric(x){if(x.metric==="checkin")return gud.lastCheckin===new Date().toDateString()?1:0;if(x.metric==="tasksDone")return gud.tasksDone||0;if(x.metric==="teamSize")return gud.activeTeam||gud.teamSize||0;if(x.metric==="share")return (gProgress.shares&&gProgress.shares[day()])||0;return 0}function claimed(x){return !!gProgress.claimed?.[day()+"_"+x.id]}
-window.nspPayReferralCommission=async(amount,source="Earning")=>{amount=+amount||0;if(!gu||amount<=0)return;try{await addDoc(collection(gdb,"earning_events"),{userId:gu.uid,userName:gud.name||"Member",amount,source,status:"pending",createdAt:serverTimestamp()})}catch(e){console.warn("Referral earning event:",e.code||e.message)}};
 function card(x,k){const p=Math.min(metric(x),x.target||1),pct=Math.min(100,p*100/(x.target||1)),done=p>=x.target;return `<div class="nsp-g-item"><h4>${esc(x.title)}</h4><p>${esc(x.description)}</p><div class="nsp-g-prog"><b style="width:${pct}%"></b></div><div class="nsp-g-line"><span style="font-size:.72rem;color:var(--tx2)">${p}/${x.target} · <b class="coin-text">+${x.reward} coins</b></span><button class="nsp-g-btn" ${(!done||claimed(x))?"disabled":""} onclick="window.nspClaim('${k}','${x.id}')">${claimed(x)?"Claimed":done?"Claim reward":"In progress"}</button></div></div>`}
-function target(id,title){const old=G(id);if(old)old.remove();const sec=document.createElement("div");sec.id=id;sec.innerHTML=title;return sec}function renderAll(){if(!gu)return;const home=target("nsp-gamify",`<div class="nsp-g-card"><div class="nsp-g-title"><h3>🎯 Today's Daily Missions</h3><span class="badge badge-em">Earn more today</span></div>${gData.missions.map(x=>card(x,"missions")).join("")||"<p class='muted'>No mission active today.</p>"}</div><div class="nsp-g-card"><div class="nsp-g-title"><h3>🏆 Weekly Challenge</h3><span class="badge badge-gold">Weekly bonus</span></div>${gData.challenges.map(x=>card(x,"challenges")).join("")||"<p class='muted'>No challenge active.</p>"}</div>`);const ms=G("sec-missions"),mt=ms?.querySelector(".app-page-title");if(ms){if(mt)mt.after(home);else ms.prepend(home);}const refer=target("nsp-quest-box",`<div class="nsp-g-card"><div class="nsp-g-title"><h3>🚀 Referral Quest</h3><span class="badge badge-gold">Invite & unlock</span></div>${gData.quests.map(x=>card(x,"quests")).join("")||"<p class='muted'>No referral quest active.</p>"}</div>`);const rs=G("sec-refer"),rt=rs?.querySelector(".app-page-title");if(rs){if(rt)rt.after(refer);else rs.prepend(refer);}const squad=target("nsp-squad-box",`<div class="nsp-g-card"><div class="nsp-g-title"><h3>👥 Team / Squad</h3><span class="badge badge-blue">${gConfig.maxMembers||5} members max</span></div><div id="nsp-squad-content"><p class="muted">Loading squad...</p></div></div>`);(G("sec-refer")||G("app"))?.append(squad);renderSquad();renderReferralLedger()}
-function renderReferralLedger(){if(!gu)return;const top=G("lb-list")?.closest(".card");if(top)top.style.display="none";const today=gCommissions.filter(x=>x.dateKey===day()).sort((a,b)=>(b.createdAt?.toDate?.()?.getTime()||0)-(a.createdAt?.toDate?.()?.getTime()||0)),sum=n=>today.filter(x=>x.generation===n).reduce((a,x)=>a+(+x.amount||0),0),board=target("nsp-referral-income-board",`<div class="nsp-g-card"><div class="nsp-g-title"><h3>💰 Today's Referral Income</h3><span class="badge badge-em">৳${(sum(1)+sum(2)+sum(3)).toFixed(2)}</span></div><div class="stat-grid" style="margin:0 0 10px"><div class="s2" style="padding:10px"><small style="color:var(--tx2)">1st Gen · 10%</small><b class="em-text" style="display:block;margin-top:3px">৳${sum(1).toFixed(2)}</b></div><div class="s2" style="padding:10px"><small style="color:var(--tx2)">2nd Gen · 5%</small><b class="gold-text" style="display:block;margin-top:3px">৳${sum(2).toFixed(2)}</b></div></div><div class="s2" style="padding:10px;margin-bottom:10px"><small style="color:var(--tx2)">3rd Gen · 3%</small><b class="coin-text" style="display:block;margin-top:3px">৳${sum(3).toFixed(2)}</b></div><div>${today.length?today.map(x=>`<div class="nsp-admin-row"><span><b>Gen ${x.generation}</b> · ${esc(x.sourceUserName||"Member")}<br><small>${esc(x.source||"Income")} · ${x.rate}%</small></span><b class="em-text">+৳${(+x.amount||0).toFixed(2)}</b></div>`).join(""):'<p style="font-size:.75rem;color:var(--tx3);text-align:center;padding:8px">আজ এখনো কোনো referral commission নেই।</p>'}</div></div>`);(G("sec-refer")||G("app"))?.append(board)}
-async function renderSquad(){if(!gu||!G("nsp-squad-content"))return;const sId=gud.squadId;if(!sId){G("nsp-squad-content").innerHTML=`<p style="font-size:.76rem;color:var(--tx2);margin-bottom:10px">বন্ধুদের নিয়ে weekly goal পূরণ করুন এবং XP অর্জন করুন।</p><input id="nsp-squad-name" placeholder="New squad name" style="margin-bottom:8px"><button class="nsp-g-btn" onclick="window.nspCreateSquad()">Create Squad</button> <input id="nsp-join-code" placeholder="Join code" style="width:110px;margin-left:5px"><button class="nsp-g-btn" onclick="window.nspJoinSquad()">Join</button>`;return}const ss=await getDoc(doc(gdb,"squads",sId));if(!ss.exists())return;const s=ss.data(),pct=Math.min(100,(s.xp||0)*100/(s.weekTarget||gConfig.weekTarget||100));G("nsp-squad-content").innerHTML=`<span class="badge badge-em">${esc(s.code||"")}</span><h4 style="margin:8px 0 4px">${esc(s.name)}</h4><p style="font-size:.75rem;color:var(--tx2)">${(s.members||[]).length}/${gConfig.maxMembers||5} members · ${s.xp||0}/${s.weekTarget||gConfig.weekTarget} XP</p><div class="nsp-g-prog"><b style="width:${pct}%"></b></div><button class="btn btn-ghost btn-sm" onclick="window.nspLeaveSquad()">Leave squad</button>`}
+function target(id,title){const old=G(id);if(old)old.remove();const sec=document.createElement("div");sec.id=id;sec.innerHTML=title;return sec}function renderAll(){if(!gu)return;const home=target("nsp-gamify",`<div class="nsp-g-card"><div class="nsp-g-title"><h3>🎯 Today's Daily Missions</h3><span class="badge badge-em">Earn more today</span></div>${gData.missions.map(x=>card(x,"missions")).join("")||"<p class='muted'>No mission active today.</p>"}</div><div class="nsp-g-card"><div class="nsp-g-title"><h3>🏆 Weekly Challenge</h3><span class="badge badge-gold">Weekly bonus</span></div>${gData.challenges.map(x=>card(x,"challenges")).join("")||"<p class='muted'>No challenge active.</p>"}</div>`);const ms=G("sec-missions"),mt=ms?.querySelector(".app-page-title");if(ms){if(mt)mt.after(home);else ms.prepend(home);}const refer=target("nsp-quest-box",`<div class="nsp-g-card"><div class="nsp-g-title"><h3>🚀 Referral Quest</h3><span class="badge badge-gold">Invite & unlock</span></div>${gData.quests.map(x=>card(x,"quests")).join("")||"<p class='muted'>No referral quest active.</p>"}</div>`);const rs=G("sec-refer"),rt=rs?.querySelector(".app-page-title");if(rs){if(rt)rt.after(refer);else rs.prepend(refer);}}
 window.nspClaim=async(k,id)=>{const col="gamification_"+k,x=(gData[k]||[]).find(a=>a.id===id);if(!x||!gu)return;const key=day()+"_"+id;if(metric(x)<x.target)return say("Complete the target first","err");try{await runTransaction(gdb,async tx=>{const pr=doc(gdb,"gamification_progress",gu.uid),us=doc(gdb,"users",gu.uid),p=(await tx.get(pr)).data()||{};if(p.claimed?.[key])throw Error("Already claimed");tx.set(pr,{claimed:{...(p.claimed||{}),[key]:true},updatedAt:serverTimestamp()},{merge:true});tx.update(us,{coins:increment(+x.reward||0)});});say("+"+x.reward+" coins added! ✅")}catch(e){say(e.message||"Could not claim","err")}};
-window.nspCreateSquad=async()=>{const n=G("nsp-squad-name")?.value.trim();if(!n)return say("Enter squad name","err");const code="SQ"+Math.random().toString(36).slice(2,7).toUpperCase();try{const ref=await addDoc(collection(gdb,"squads"),{name:n,code,members:[gu.uid],xp:0,weekTarget:gConfig.weekTarget||100,createdAt:serverTimestamp()});await updateDoc(doc(gdb,"users",gu.uid),{squadId:ref.id});say("Squad created ✅")}catch(e){say(e.message,"err")}};
-window.nspJoinSquad=async()=>{const code=G("nsp-join-code")?.value.trim().toUpperCase();if(!code)return say("Enter squad code","err");try{const q=query(collection(gdb,"squads"),where("code","==",code),limit(1)),s=await getDocs(q);if(s.empty)throw Error("Squad not found");const r=s.docs[0].ref;await runTransaction(gdb,async tx=>{const d=(await tx.get(r)).data(),m=d.members||[];if(m.length>=gConfig.maxMembers)throw Error("Squad is full");if(!m.includes(gu.uid))tx.update(r,{members:arrayUnion(gu.uid)});tx.update(doc(gdb,"users",gu.uid),{squadId:r.id})});say("Joined squad ✅")}catch(e){say(e.message,"err")}};window.nspLeaveSquad=async()=>{if(!gud.squadId)return;try{await updateDoc(doc(gdb,"squads",gud.squadId),{members:arrayRemove(gu.uid)});await updateDoc(doc(gdb,"users",gu.uid),{squadId:null});say("Left squad") }catch(e){say(e.message,"err")}};
 function renderAdmin(){if(!isAdmin()||!G("nsp-admin-lists"))return;G("nsp-admin-lists").innerHTML=[["missions","Daily Missions"],["quests","Referral Quests"],["challenges","Weekly Challenges"]].map(([k,t])=>`<div class="nsp-admin-box"><h3>${t}</h3>${(gData[k]||[]).map(x=>`<div class="nsp-admin-row"><span>${esc(x.title)}<br><small>${x.active?"Active":"Inactive"} · +${x.reward}</small></span><span><button onclick="window.nspEdit('${k}','${x.id}')">Edit</button><button onclick="window.nspDelete('${k}','${x.id}')">Delete</button></span></div>`).join("")||"<small>No active items.</small>"}</div>`).join("")}
 G("nsp-admin-fab").onclick=()=>G("nsp-admin-panel").classList.add("open");G("nsp-admin-close").onclick=()=>G("nsp-admin-panel").classList.remove("open");G("nsp-admin-panel").onclick=e=>{if(e.target===G("nsp-admin-panel"))G("nsp-admin-panel").classList.remove("open")};window.nspEdit=(k,id)=>{const x=gData[k].find(a=>a.id===id),f=G("nsp-admin-form");f.id.value=id;f.kind.value=k;f.metric.value=x.metric;f.title.value=x.title;f.description.value=x.description;f.target.value=x.target;f.reward.value=x.reward;f.scrollIntoView({behavior:"smooth"})};window.nspDelete=async(k,id)=>{if(confirm("Delete this campaign?"))try{await deleteDoc(doc(gdb,"gamification_"+k,id));say("Deleted")}catch(e){say(e.message,"err")}};
 G("nsp-admin-form").onsubmit=async e=>{e.preventDefault();if(!isAdmin())return;const f=new FormData(e.target),k=f.get("kind"),id=f.get("id"),v={kind:k,title:f.get("title").trim(),description:f.get("description").trim(),metric:f.get("metric"),target:+f.get("target"),reward:+f.get("reward"),active:true,updatedAt:serverTimestamp()};try{if(id)await updateDoc(doc(gdb,"gamification_"+k,id),v);else await addDoc(collection(gdb,"gamification_"+k),{...v,createdAt:serverTimestamp()});e.target.reset();say("Campaign saved ✅")}catch(e){say(e.message,"err")}};G("nsp-save-rules").onclick=async()=>{try{await setDoc(doc(gdb,"gamification_settings","main"),{maxMembers:+G("nsp-max-members").value||5,weekTarget:+G("nsp-week-target").value||100},{merge:true});say("Squad rules saved ✅")}catch(e){say(e.message,"err")}};
-const activity=["Someone completed a Daily Mission","A member unlocked a Referral Quest","New Squad earned weekly XP","A payout request is being reviewed"];setInterval(()=>{const el=G("nsp-activity");if(!el)return;el.querySelector("span").textContent=activity[Math.floor(Math.random()*activity.length)];el.classList.add("show");setTimeout(()=>el.classList.remove("show"),4300)},11000);
 onAuthStateChanged(gAuth,u=>{gu=u;if(u){attach()}else{gUnsubs.forEach(x=>x());gUnsubs=[];document.body.classList.remove("nsp-admin")}});
 
 // =========================================================
@@ -2959,9 +2930,799 @@ document.addEventListener('DOMContentLoaded',function(){
  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 });
 </script>
+<!-- NS PRIME Growth + Referral Pack module (additive) -->
+<style>
+#gx-home,#gx-refer,#gx-tasks-x{margin:14px 0}
+.gx-card{background:linear-gradient(145deg,rgba(0,229,160,.10),var(--s2));border:1px solid var(--embd);border-radius:var(--r);padding:16px;margin-bottom:12px}
+.gx-card.gold{background:linear-gradient(145deg,rgba(245,200,66,.12),var(--s2));border-color:var(--gdbd)}
+.gx-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.gx-title h3{font-size:.95rem;margin:0}
+.gx-sub{font-size:.75rem;color:var(--tx2);line-height:1.55}
+.gx-prog{height:9px;border-radius:10px;background:var(--s3);overflow:hidden;margin:8px 0}
+.gx-prog b{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,var(--em),var(--gd));transition:width .6s}
+.gx-btn{border:0;border-radius:9px;padding:9px 13px;background:linear-gradient(135deg,var(--em),#00C882);color:#001A0C;font:700 .75rem var(--f);cursor:pointer;white-space:nowrap}
+.gx-btn.gold{background:linear-gradient(135deg,var(--gd),#F59E0B);color:#1A0A00}
+.gx-btn.ghost{background:var(--s3);color:var(--tx);border:1px solid var(--bd2)}
+.gx-btn:disabled{opacity:.45;cursor:not-allowed}
+.gx-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--bd)}
+.gx-row:first-of-type{border-top:0}
+.gx-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.gx-stat{background:var(--s2);border:1px solid var(--bd);border-radius:12px;padding:11px;text-align:center}
+.gx-stat b{display:block;font-size:1.05rem;font-family:var(--fm)}
+.gx-stat span{font-size:.68rem;color:var(--tx2)}
+.gx-big{font-size:1.5rem;font-weight:900;font-family:var(--fm)}
+.gx-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:10px;border:1px solid var(--bd2);background:var(--s2);color:var(--tx);font:600 .8rem var(--f);cursor:pointer}
+.gx-opt.sel{border-color:var(--em);background:var(--emb)}
+.gx-modal{position:fixed;inset:0;z-index:1100;background:rgba(0,0,0,.75);backdrop-filter:blur(5px);display:none;align-items:center;justify-content:center;padding:18px}
+.gx-modal.open{display:flex}
+.gx-sheet{width:min(430px,100%);max-height:92vh;overflow:auto;background:var(--bg2);border:1px solid var(--bd2);border-radius:22px;padding:22px;text-align:center}
+#gx-wheel{width:250px;height:250px;margin:14px auto;border-radius:50%;border:8px solid var(--gd);position:relative;transition:transform 4.2s cubic-bezier(.12,.8,.16,1)}
+#gx-wheel-pointer{width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:22px solid var(--gd);margin:0 auto -8px;position:relative;z-index:2}
+#gx-scratch{width:250px;height:130px;margin:14px auto;border-radius:14px;background:linear-gradient(135deg,#8a93a5,#c7cede);color:#101928;display:flex;align-items:center;justify-content:center;font:900 1.3rem var(--f);cursor:pointer;user-select:none}
+.gx-share{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.gx-share a,.gx-share button{flex:1;min-width:100px;text-align:center;text-decoration:none}
+.gx-input{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--bd2);background:var(--s2);color:var(--tx);font:600 .8rem var(--f);margin:6px 0}
+.gx-team-row{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--bd);font-size:.78rem}
+.gx-team-row:first-of-type{border-top:0}
+.gx-lvl{font:700 .62rem var(--fm);padding:2px 7px;border-radius:20px;background:var(--emb);color:var(--em);border:1px solid var(--embd)}
+.gx-lvl.l2{background:var(--gdb);color:var(--gd);border-color:var(--gdbd)}
+.gx-lvl.l3{background:var(--s3);color:var(--tx2);border-color:var(--bd2)}
+@media(max-width:520px){.gx-grid{grid-template-columns:1fr 1fr}}
+</style>
+<div class="gx-modal" id="gx-spin-modal"><div class="gx-sheet">
+<h3 style="margin:0 0 4px">🎡 Lucky Spin</h3><p class="gx-sub">প্রতিদিন ১ বার FREE spin — coin জিতুন!</p>
+<div id="gx-wheel-pointer"></div><div id="gx-wheel"></div>
+<div class="gx-big" id="gx-spin-result"></div>
+<button class="gx-btn gold" id="gx-spin-btn" style="width:100%;padding:13px;margin-top:8px">SPIN NOW</button>
+<button class="gx-btn ghost" id="gx-spin-close" style="width:100%;padding:11px;margin-top:8px">Close</button>
+</div></div>
+<div class="gx-modal" id="gx-scratch-modal"><div class="gx-sheet">
+<h3 style="margin:0 0 4px">🎟️ Scratch Card</h3><p class="gx-sub">Card টায় click করুন — surprise coin!</p>
+<div id="gx-scratch">TAP TO SCRATCH</div>
+<div class="gx-big" id="gx-scratch-result"></div>
+<button class="gx-btn ghost" id="gx-scratch-close" style="width:100%;padding:11px">Close</button>
+</div></div>
+<div class="gx-modal" id="gx-quiz-modal"><div class="gx-sheet" style="text-align:left">
+<h3 style="margin:0 0 4px;text-align:center">🧠 Daily Quiz</h3><p class="gx-sub" style="text-align:center">৩টা প্রশ্ন — প্রতিটা সঠিক উত্তরে 10 coin</p>
+<div id="gx-quiz-body"></div>
+<button class="gx-btn" id="gx-quiz-submit" style="width:100%;padding:13px;margin-top:10px">Submit</button>
+<button class="gx-btn ghost" id="gx-quiz-close" style="width:100%;padding:11px;margin-top:8px">Close</button>
+</div></div>
+<script type="module">
+import{initializeApp,getApps}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-app.js";
+import{getAuth,onAuthStateChanged}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-auth.js";
+import{getFirestore,doc,getDoc,setDoc,addDoc,updateDoc,collection,query,where,limit,onSnapshot,getDocs,runTransaction,serverTimestamp,increment,arrayUnion,orderBy,Timestamp}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore.js";
+const FCFG={apiKey:"AIzaSyCU2RfLeclEyyxzEActtl5ks1P_NPvATOE",authDomain:"ns-prime-d7ca5.firebaseapp.com",projectId:"ns-prime-d7ca5",storageBucket:"ns-prime-d7ca5.firebasestorage.app",messagingSenderId:"172231719671",appId:"1:172231719671:web:3dafc0ace7b44fbe0071f2"};
+const app=getApps()[0]||initializeApp(FCFG),auth=getAuth(app),db=getFirestore(app);
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const say=(m,t="ok")=>window.toast?window.toast(m,t):alert(m);
+const today=()=>new Date().toISOString().slice(0,10);
+const CFG={joinBonus:50,firstTaskBonus:30,spinPrizes:[0,5,10,15,20,30,50,100],quizPer:10,scratchMin:20,scratchMax:100,happyCoins:25,happyStart:19,happyEnd:20,rates:[0.10,0.05,0.02],miles:[[10,1000],[50,7500],[100,20000]],unlock5:100,unlock20:300,viewsPer1000:50};
+let me=null,ud={},team=[],teamReady=false,processing=false,unsubs=[];
+const myRef=()=>doc(db,"users",me.uid);
+const refLink=()=>location.origin+location.pathname+"?ref="+encodeURIComponent(ud.referralCode||"");
+async function notifySelf(title,body){try{await addDoc(collection(db,"notifications"),{userId:me.uid,title,body,read:false,createdAt:Timestamp.now()})}catch(e){}}
+async function pushNotif(title,body){try{if("Notification"in window&&Notification.permission==="granted")new Notification(title,{body,icon:""})}catch(e){}}
+async function creditOnce(flag,val,fields,msg){
+  try{await runTransaction(db,async tx=>{const r=myRef(),s=await tx.get(r),d=s.data()||{};if(d[flag]===val)throw new Error("__done");tx.update(r,{[flag]:val,...fields});});
+  if(msg){say(msg);notifySelf("🎁 Bonus!",msg);pushNotif("NS PRIME Bonus",msg);}return true;}
+  catch(e){if(e.message==="__done")return false;console.warn("creditOnce",e);return false;}
+}
+
+/* ===== NS PRIME Growth Pack: main logic (part 2) ===== */
+const HH=()=>{const h=new Date().getHours();return h>=CFG.happyStart&&h<CFG.happyEnd};
+function wdCountdown(){const lt=ud.lastWithdrawTime?.toDate?.();if(!lt)return"এখনই তুলতে পারবেন!";const diff=24-(Date.now()-lt.getTime())/36e5;if(diff<=0)return"এখনই তুলতে পারবেন!";const h=Math.floor(diff),m=Math.ceil((diff-h)*60);return `আর ${h}ঘ ${m}মি পর`;}
+function insertAfterTitle(secId,el){const sec=$(secId);if(!sec)return;const old=$(el.id);if(old)old.remove();const t=sec.querySelector(".app-page-title");if(t)t.after(el);else sec.prepend(el);}
+function mk(id,html){const d=document.createElement("div");d.id=id;d.innerHTML=html;return d;}
+function renderHome(){
+  const bal=+ud.balance||0,pct=Math.min(100,bal*10);
+  const cards=[];
+  cards.push(`<div class="gx-card gold"><div class="gx-title"><h3>💸 প্রতিদিন ৳10 Withdraw</h3><span class="badge badge-gold">Daily Payout</span></div>
+  <div class="gx-big">৳${bal.toFixed(2)} <span style="font-size:.8rem;color:var(--tx2)">/ ৳10 লক্ষ্য</span></div>
+  <div class="gx-prog"><b style="width:${pct}%"></b></div>
+  <p class="gx-sub">মাত্র ৳10 হলেই প্রতিদিন bKash এ টাকা তুলুন! পরের withdraw: <b style="color:var(--tx)">${wdCountdown()}</b></p>
+  <button class="gx-btn gold" style="width:100%;margin-top:10px" onclick="navigate('wallet')">⚡ Wallet এ যান — ৳10 তুলুন</button></div>`);
+  const spinDone=ud.gxSpinDate===today(),quizDone=ud.gxQuizDate===today(),happyDone=ud.gxHappyDate===today();
+  const scratchAvail=Math.max(0,Math.floor((+ud.tasksDone||0)/5)-(+ud.gxScratchUsed||0));
+  cards.push(`<div class="gx-card"><div class="gx-title"><h3>🎁 Daily Bonus Zone</h3><span class="badge badge-em">Free coins</span></div>
+  <div class="gx-grid">
+  <button class="gx-btn ${spinDone?"ghost":""}" ${spinDone?"disabled":""} onclick="window.gxOpenSpin()">🎡 Lucky Spin ${spinDone?"✓":"FREE"}</button>
+  <button class="gx-btn ${quizDone?"ghost":""}" ${quizDone?"disabled":""} onclick="window.gxOpenQuiz()">🧠 Daily Quiz ${quizDone?"✓":"+30"}</button>
+  <button class="gx-btn ${scratchAvail?"":"ghost"}" ${scratchAvail?"":"disabled"} onclick="window.gxOpenScratch()">🎟️ Scratch ×${scratchAvail}</button>
+  <button class="gx-btn ${HH()&&!happyDone?"gold":"ghost"}" ${HH()&&!happyDone?"":"disabled"} onclick="window.gxHappy()">⚡ Happy Hour ${HH()?(happyDone?"✓":"+25"):"7–8 PM"}</button>
+  </div><p class="gx-sub" style="margin-top:9px">প্রতিদিন spin, quiz আর Happy Hour (সন্ধ্যা ৭টা–৮টা) থেকে ফ্রি coin নিন। প্রতি ৫টা task এ ১টা Scratch Card!</p></div>`);
+  
+  insertAfterTitle("sec-home",mk("gx-home",cards.join("")));
+}
+function renderRefer(){
+  const ts=+ud.teamSize||0;
+  const nextMile=CFG.miles.find(m=>ts<m[0]);
+  const mileBar=nextMile?`<div class="gx-prog"><b style="width:${Math.min(100,ts*100/nextMile[0])}%"></b></div><p class="gx-sub">🎯 <b style="color:var(--tx)">${nextMile[0]} referral</b> হলে <b style="color:var(--em)">${nextMile[1].toLocaleString()} coin</b> bonus — আপনার হয়েছে ${ts}, বাকি ${nextMile[0]-ts} জন!</p>`:`<p class="gx-sub">🎉 সব milestone complete!</p>`;
+  const mileBtns=CFG.miles.map(([n,r])=>{const claimed=ud["gxMile"+n];const can=ts>=n&&!claimed;return `<div class="gx-row"><span>${n} Referral Milestone</span><b style="color:var(--em)">+${r.toLocaleString()} coin</b><button class="gx-btn" ${can?"":"disabled"} onclick="window.gxMile(${n},${r})">${claimed?"✓ Claimed":can?"Claim":"🔒 "+ts+"/"+n}</button></div>`}).join("");
+  const u5=ts>=5,u20=ts>=20;
+  const unlocks=`<div class="gx-row"><span>⭐ Premium Task Access (5 referral)</span><b>${u5?(ud.gxUnlock5?"✓ Unlocked":"🎁 +100 coin বাকি"):"🔒 "+ts+"/5"}</b>${u5&&!ud.gxUnlock5?`<button class="gx-btn" onclick="window.gxUnlock(5)">Claim</button>`:""}</div>
+  <div class="gx-row"><span>🚀 Fast Withdraw (20 referral)</span><b>${u20?(ud.gxUnlock20?"✓ Unlocked":"🎁 +300 coin বাকি"):"🔒 "+ts+"/20"}</b>${u20&&!ud.gxUnlock20?`<button class="gx-btn" onclick="window.gxUnlock(20)">Claim</button>`:""}</div>`;
+  const lv=[0,0,0];team.forEach(m=>{const i=(m.upline||[]).indexOf(me.uid);if(i>=0&&i<3)lv[i]++});
+  const teamRows=team.slice(0,30).map(m=>{const i=(m.upline||[]).indexOf(me.uid);return `<div class="gx-team-row"><span>${esc(m.name||"Member")} <span class="gx-lvl ${i===1?"l2":i===2?"l3":""}">L${i+1}</span></span><span style="color:var(--tx2)">${+m.tasksDone||0} tasks</span><b style="color:var(--em)">৳${(+m.totalEarnings||0).toFixed(2)}</b></div>`}).join("")||`<p class="gx-sub">এখনো team member নেই — link share করে শুরু করুন!</p>`;
+  const shareText=encodeURIComponent(`🔥 NS PRIME — প্রতিদিন ইনকাম করুন!\n✅ প্রতিদিন মাত্র ৳10 হলেই bKash withdraw\n✅ Task, Reels, Smart Link দিয়ে আয়\n✅ Invite করলে 3 Level পর্যন্ত commission (10%•5%•2%)\n👉 Join: ${refLink()}\n🎟️ Referral Code: ${ud.referralCode||""}`);
+  const html=`<div class="gx-card gold"><div class="gx-title"><h3>🚀 Referral Target</h3><span class="badge badge-gold">3-Level: 10% • 5% • 2%</span></div>${mileBar}${mileBtns}${unlocks}</div>
+  <div class="gx-card"><div class="gx-title"><h3>👥 Team Income Dashboard</h3><span class="badge badge-em">Auto commission</span></div>
+  <div class="gx-grid" style="grid-template-columns:1fr 1fr 1fr">
+  <div class="gx-stat"><b>${lv[0]}</b><span>Level 1 · 10%</span></div><div class="gx-stat"><b>${lv[1]}</b><span>Level 2 · 5%</span></div><div class="gx-stat"><b>${lv[2]}</b><span>Level 3 · 2%</span></div></div>
+  <p class="gx-sub" style="margin:8px 0">💰 মোট referral income: <b style="color:var(--em)">৳${(+ud.referralEarnings||0).toFixed(2)}</b> — team এর কেউ earn করলেই আপনার balance এ auto commission চলে আসবে!</p>${teamRows}</div>
+  <div class="gx-card"><div class="gx-title"><h3>👑 Weekly Referral King</h3><span class="badge badge-gold">এই সপ্তাহ</span></div><div id="gx-king"><p class="gx-sub">Loading…</p></div></div>
+  <div class="gx-card"><div class="gx-title"><h3>📣 Share Pack — এক click এ marketing</h3></div>
+  <p class="gx-sub">Ready-made Bangla post + আপনার link। Copy করে Facebook/WhatsApp/Telegram group এ paste করুন:</p>
+  <textarea class="gx-input" id="gx-share-text" rows="6" readonly>🔥 NS PRIME — প্রতিদিন ইনকাম করুন!
+✅ প্রতিদিন মাত্র ৳10 হলেই bKash withdraw
+✅ Task, Reels, Smart Link দিয়ে আয়
+✅ Invite করলে 3 Level পর্যন্ত commission (10%•5%•2%)
+👉 Join: ${refLink()}
+🎟️ Referral Code: ${ud.referralCode||""}</textarea>
+  <div class="gx-share"><button class="gx-btn" onclick="window.gxCopyShare()">📋 Copy Post</button>
+  <a class="gx-btn" style="background:#25D366;color:#04240f" href="https://wa.me/?text=${shareText}" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="gx-btn" style="background:#229ED9;color:#fff" href="https://t.me/share/url?url=${encodeURIComponent(refLink())}&text=${shareText}" target="_blank" rel="noopener">Telegram</a>
+  <a class="gx-btn" style="background:#1877F2;color:#fff" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(refLink())}" target="_blank" rel="noopener">Facebook</a></div>
+  <button class="gx-btn gold" style="width:100%;margin-top:10px" onclick="window.gxCard()">🖼️ আমার Earning Card বানান (ছবি share করুন)</button></div>`;
+  insertAfterTitle("sec-refer",mk("gx-refer",html));
+  loadKing();
+}
+function renderTasksX(){
+  const html=`<div class="gx-card"><div class="gx-title"><h3>🎬 Video Views Reward</h3><span class="badge badge-em">প্রতি 1,000 views = ${CFG.viewsPer1000} coin</span></div>
+  <p class="gx-sub">NS PRIME নিয়ে TikTok/Facebook/YouTube এ video বানান, views বাড়লে coin পান! Video link আর views সংখ্যা submit করুন — admin check করে approve করলেই coin পাবেন।</p>
+  <input class="gx-input" id="gx-vw-link" placeholder="Video link (TikTok/Facebook/YouTube)">
+  <input class="gx-input" id="gx-vw-views" type="number" min="100" placeholder="মোট views (কমপক্ষে 100)">
+  <button class="gx-btn" style="width:100%" onclick="window.gxSubmitViews()">Submit for Admin Check</button>
+  <div id="gx-vw-list" style="margin-top:8px"></div></div>`;
+  insertAfterTitle("sec-tasks",mk("gx-tasks-x",html));
+  renderMyClaims();
+}
+function renderAffiliateX(){
+  const sec=$("sec-affiliate");if(!sec||$("gx-aff-x"))return;
+  const el=mk("gx-aff-x",`<div class="gx-card gold"><div class="gx-title"><h3>🎓 Coin দিয়ে Course Discount</h3><span class="badge badge-gold">NS IT Academy</span></div>
+  <p class="gx-sub">আপনার referral code দিয়ে NS IT Academy র যেকোনো course এ ভর্তি হলে <b style="color:var(--tx)">extra 5% discount</b>! Academy তে যোগাযোগের সময় এই code টা দেখান:</p>
+  <div class="gx-big" style="text-align:center;margin:10px 0">NSP-${esc(ud.referralCode||"")}</div>
+  <button class="gx-btn gold" style="width:100%" onclick="window.gxCopyCode()">📋 Code Copy করুন</button></div>`);
+  sec.append(el);
+}
+async function loadKing(){
+  const el=$("gx-king");if(!el)return;
+  try{
+    const now=new Date(),day0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    const monday=new Date(day0.getTime()-(((day0.getDay()+6)%7)*864e5));
+    const s=await getDocs(query(collection(db,"users"),where("joinDate",">=",Timestamp.fromDate(monday)),limit(500)));
+    const cnt={};s.forEach(d=>{const c=d.data().joinedVia;if(c&&c!=="Direct")cnt[c]=(cnt[c]||0)+1;});
+    const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5);
+    if(!top.length){el.innerHTML=`<p class="gx-sub">এই সপ্তাহে এখনো কেউ referral আনেনি — আপনিই প্রথম King হোন! 👑</p>`;return;}
+    const names={};
+    for(const [code] of top){try{const q=await getDocs(query(collection(db,"users"),where("referralCode","==",code),limit(1)));q.forEach(d=>names[code]=d.data().name||"Member");}catch(e){}}
+    el.innerHTML=top.map(([code,n],i)=>`<div class="gx-row"><span>${["👑","🥈","🥉","4.","5."][i]} ${esc(names[code]||code)}</span><b style="color:var(--em)">${n} referral</b></div>`).join("")+`<p class="gx-sub" style="margin-top:8px">সপ্তাহ শেষে #1 Referral King পাবেন বিশেষ prize! বেশি referral = বেশি সুযোগ।</p>`;
+  }catch(e){el.innerHTML=`<p class="gx-sub">Ranking load হয়নি — পরে আবার দেখুন।</p>`;}
+}
+function renderMyClaims(){
+  const el=$("gx-vw-list");if(!el)return;
+  const claims=Array.isArray(ud.gxViewClaims)?ud.gxViewClaims:[];
+  if(!claims.length){el.innerHTML="";return;}
+  el.innerHTML=claims.slice(-5).reverse().map(c=>`<div class="gx-row"><span style="font-size:.72rem;word-break:break-all">${esc(String(c.link||"").slice(0,42))}…</span><span>${(+c.views||0).toLocaleString()} views</span><b>${c.status==="approved"?"✅ +"+c.coins+" coin":c.status==="rejected"?"❌ Rejected":"⏳ Pending"}</b></div>`).join("");
+}
+
+/* ===== NS PRIME Growth Pack: actions + engines (part 3) ===== */
+const QUIZ=[["বাংলাদেশের জাতীয় ফল কোনটি?",["আম","কাঁঠাল","লিচু"],1],["ঢাকা কোন নদীর তীরে?",["পদ্মা","বুড়িগঙ্গা","যমুনা"],1],["বাংলাদেশের মুদ্রার নাম?",["রুপি","টাকা","দিনার"],1],["সূর্য কোন দিকে ওঠে?",["পশ্চিমে","উত্তরে","পূর্বে"],2],["পৃথিবীর সবচেয়ে বড় মহাসাগর?",["প্রশান্ত","আটলান্টিক","ভারত"],0],["বাংলাদেশের জাতীয় সংগীতের রচয়িতা?",["নজরুল","রবীন্দ্রনাথ ঠাকুর","জসীমউদ্দীন"],1],["এক ডজন = কয়টি?",["10","12","20"],1],["পানির রাসায়নিক সংকেত?",["CO2","O2","H2O"],2],["বাংলাদেশের স্বাধীনতা দিবস?",["16 ডিসেম্বর","26 মার্চ","21 ফেব্রুয়ারি"],1],["কম্পিউটারের জনক?",["বিল গেটস","চার্লস ব্যাবেজ","নিউটন"],1],["বছরে কয়টি মাস?",["10","11","12"],2],["বাংলাদেশের বর্তমান রাজধানী?",["চট্টগ্রাম","ঢাকা","খুলনা"],1]];
+let quizSel={},quizSet=[];
+window.gxOpenSpin=()=>{const w=$("gx-wheel");const cols=["#FF4D6D","#00E5A0","#F5C842","#4F8EF7","#00E5A0","#F59E0B","#4F8EF7","#FFD966"];w.style.background=`conic-gradient(${CFG.spinPrizes.map((p,i)=>`${cols[i]} ${i*45}deg ${(i+1)*45}deg`).join(",")})`;w.style.transform="rotate(0deg)";$("gx-spin-result").textContent="";$("gx-spin-modal").classList.add("open");};
+$("gx-spin-close").onclick=()=>$("gx-spin-modal").classList.remove("open");
+let spinBusy=false;
+$("gx-spin-btn").onclick=async()=>{if(spinBusy)return;if(ud.gxSpinDate===today()){say("আজকের spin শেষ — কাল আবার!","err");return;}
+  const extra=ud.gxSpinExtra===today();
+  spinBusy=true;$("gx-spin-btn").disabled=true;
+  const weights=[22,20,18,15,11,8,4,2];let r=Math.random()*100,idx=0,acc=0;for(let i=0;i<weights.length;i++){acc+=weights[i];if(r<=acc){idx=i;break;}}
+  const prize=CFG.spinPrizes[idx];const rot=360*6-(idx*45+22.5);const w=$("gx-wheel");w.style.transform=`rotate(${rot}deg)`;
+  setTimeout(async()=>{spinBusy=false;$("gx-spin-btn").disabled=false;
+    if(extra){const ok=await creditOnce("gxSpinExtraUsed",today(),{coins:increment(prize)},"🎡 Extra spin: +"+prize+" coins!");if(ok)$("gx-spin-result").textContent="+"+prize+" COINS 🎉";}
+    else{const ok=await creditOnce("gxSpinDate",today(),{coins:increment(prize)},"🎡 Spin: +"+prize+" coins!");if(ok)$("gx-spin-result").textContent="+"+prize+" COINS 🎉";}
+    renderHomeSoon();},4400);};
+window.gxBuySpin=async()=>{if((+ud.coins||0)<50){say("কমপক্ষে 50 coin লাগবে","err");return;}
+  try{await runTransaction(db,async tx=>{const r=myRef(),s=await tx.get(r),d=s.data()||{};if(d.gxSpinExtra===today())throw new Error("Extra spin already bought");if((+d.coins||0)<50)throw new Error("Coin কম আছে");tx.update(r,{coins:increment(-50),gxSpinExtra:today(),gxSpinExtraUsed:null});});say("Extra spin ready! 🎡");window.gxOpenSpin();}catch(e){say(e.message,"err");}};
+window.gxOpenQuiz=()=>{const seed=[...today()].reduce((a,c)=>a+c.charCodeAt(0),0);quizSet=[0,1,2].map(k=>QUIZ[(seed+k*4)%QUIZ.length]);quizSel={};
+  $("gx-quiz-body").innerHTML=quizSet.map((q,i)=>`<div style="margin:12px 0"><b style="font-size:.85rem">${i+1}. ${esc(q[0])}</b>${q[1].map((o,j)=>`<button class="gx-opt" id="gxq-${i}-${j}" onclick="window.gxPick(${i},${j})">${esc(o)}</button>`).join("")}</div>`).join("");
+  $("gx-quiz-modal").classList.add("open");};
+window.gxPick=(i,j)=>{quizSel[i]=j;quizSet[i][1].forEach((_,k)=>{const b=$("gxq-"+i+"-"+k);if(b)b.classList.toggle("sel",k===j);});};
+$("gx-quiz-close").onclick=()=>$("gx-quiz-modal").classList.remove("open");
+$("gx-quiz-submit").onclick=async()=>{if(Object.keys(quizSel).length<3){say("সব প্রশ্নের উত্তর দিন","err");return;}
+  let score=0;quizSet.forEach((q,i)=>{if(quizSel[i]===q[2])score++;});const coins=score*CFG.quizPer;
+  $("gx-quiz-modal").classList.remove("open");
+  if(coins>0)await creditOnce("gxQuizDate",today(),{coins:increment(coins),gxQuizScore:score},`🧠 Quiz: ${score}/3 সঠিক — +${coins} coins!`);
+  else say("এবার হয়নি — কাল আবার try করুন!","err");renderHomeSoon();};
+window.gxOpenScratch=()=>{$("gx-scratch").textContent="TAP TO SCRATCH";$("gx-scratch-result").textContent="";$("gx-scratch-modal").classList.add("open");};
+$("gx-scratch-close").onclick=()=>$("gx-scratch-modal").classList.remove("open");
+$("gx-scratch").onclick=async()=>{const avail=Math.floor((+ud.tasksDone||0)/5)-(+ud.gxScratchUsed||0);if(avail<1){say("Scratch card নেই — আরো task করুন!","err");return;}
+  const prize=CFG.scratchMin+Math.floor(Math.random()*(CFG.scratchMax-CFG.scratchMin+1));
+  try{await runTransaction(db,async tx=>{const r=myRef(),s=await tx.get(r),d=s.data()||{};const a=Math.floor((+d.tasksDone||0)/5)-(+d.gxScratchUsed||0);if(a<1)throw new Error("No card left");tx.update(r,{gxScratchUsed:increment(1),coins:increment(prize)});});
+  $("gx-scratch").textContent="🎉 +"+prize;$("gx-scratch-result").textContent=prize+" COINS!";say("🎟️ Scratch: +"+prize+" coins!");notifySelf("🎟️ Scratch Card","+"+prize+" coins পেয়েছেন!");renderHomeSoon();}
+  catch(e){say(e.message,"err");}};
+window.gxHappy=async()=>{if(!HH()){say("Happy Hour সন্ধ্যা ৭টা–৮টা","err");return;}const ok=await creditOnce("gxHappyDate",today(),{coins:increment(CFG.happyCoins)},"⚡ Happy Hour bonus +"+CFG.happyCoins+" coins!");if(ok)renderHomeSoon();};
+window.gxMile=async(n,r)=>{const ok=await creditOnce("gxMile"+n,"yes",{coins:increment(r)},`🏆 ${n} referral milestone — +${r.toLocaleString()} coins!`);if(ok)renderReferSoon();};
+window.gxUnlock=async(n)=>{const amt=n===5?CFG.unlock5:CFG.unlock20;const ok=await creditOnce("gxUnlock"+n,"yes",{coins:increment(amt)},`🔓 ${n} referral unlock bonus — +${amt} coins!`);if(ok)renderReferSoon();};
+window.gxCopyShare=()=>{const t=$("gx-share-text");if(!t)return;t.select();navigator.clipboard?.writeText(t.value).then(()=>say("Post copy হয়েছে! 📋")).catch(()=>{document.execCommand("copy");say("Copy হয়েছে! 📋");});};
+window.gxCopyCode=()=>{navigator.clipboard?.writeText("NSP-"+(ud.referralCode||"")).then(()=>say("Discount code copy হয়েছে! 📋"));};
+window.gxCard=async()=>{say("Card তৈরি হচ্ছে…");
+  const cv=document.createElement("canvas");cv.width=1080;cv.height=1080;const x=cv.getContext("2d");
+  const g=x.createLinearGradient(0,0,1080,1080);g.addColorStop(0,"#060B12");g.addColorStop(1,"#0B3D2E");x.fillStyle=g;x.fillRect(0,0,1080,1080);
+  x.strokeStyle="#F5C842";x.lineWidth=10;x.strokeRect(30,30,1020,1020);
+  x.fillStyle="#00E5A0";x.font="900 90px sans-serif";x.textAlign="center";x.fillText("NS PRIME",540,170);
+  x.fillStyle="#EDF2F9";x.font="700 44px sans-serif";x.fillText("Earn Smart. Get Paid Daily.",540,240);
+  x.font="800 58px sans-serif";x.fillText(ud.name||"Member",540,380);
+  x.fillStyle="#F5C842";x.font="900 110px sans-serif";x.fillText("৳"+(+ud.totalEarnings||0).toFixed(0),540,540);
+  x.fillStyle="#EDF2F9";x.font="600 40px sans-serif";x.fillText("মোট ইনকাম • মোট উত্তোলন ৳"+(+ud.totalWithdrawn||0).toFixed(0),540,620);
+  x.fillStyle="#00E5A0";x.font="700 46px sans-serif";x.fillText("প্রতিদিন ৳10 bKash Withdraw!",540,720);
+  const done=()=>{x.fillStyle="#EDF2F9";x.font="800 52px sans-serif";x.fillText("Code: "+(ud.referralCode||""),540,950);x.font="500 30px sans-serif";x.fillStyle="#7E8FA8";x.fillText(refLink(),540,1000);
+    const a=document.createElement("a");a.download="ns-prime-earning-card.png";a.href=cv.toDataURL("image/png");a.click();say("Card download হয়েছে — share করুন! 🖼️");};
+  const img=new Image();img.crossOrigin="anonymous";img.onload=()=>{try{x.drawImage(img,790,760,180,180);}catch(e){}done();};img.onerror=done;img.src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&margin=6&data="+encodeURIComponent(refLink());
+  setTimeout(()=>{if(!done._f){done._f=1;}},3000);};
+window.gxSubmitViews=async()=>{const link=$("gx-vw-link").value.trim(),views=parseInt($("gx-vw-views").value)||0;
+  if(!/^https?:\/\//.test(link)){say("সঠিক video link দিন","err");return;}if(views<100){say("কমপক্ষে 100 views লাগবে","err");return;}
+  const coins=Math.floor(views/1000)*CFG.viewsPer1000;const claim={id:String(Date.now()),link,views,coins,status:"pending",date:today()};
+  try{await runTransaction(db,async tx=>{const r=myRef(),s=await tx.get(r),d=s.data()||{};const arr=Array.isArray(d.gxViewClaims)?d.gxViewClaims:[];tx.update(r,{gxViewClaims:[...arr,claim]});});}catch(e){say("Save হয়নি: "+e.message,"err");return;}
+  try{await addDoc(collection(db,"reel_view_claims"),{userId:me.uid,userName:ud.name||"Member",link,views,coins,status:"pending",createdAt:serverTimestamp()});}catch(e){}
+  $("gx-vw-link").value="";$("gx-vw-views").value="";say("Submit হয়েছে! Admin check করে coin দেবেন ✅");renderMyClaims();};
+async function watchApprovedClaims(){
+  const claims=Array.isArray(ud.gxViewClaims)?ud.gxViewClaims:[];
+  for(const c of claims){if(c.status==="approved"&&!c.credited&&(+c.coins||0)>0){
+    try{await runTransaction(db,async tx=>{const r=myRef(),s=await tx.get(r),d=s.data()||{};const arr=(d.gxViewClaims||[]).map(k=>k.id===c.id?{...k,credited:true}:k);if(!(d.gxViewClaims||[]).find(k=>k.id===c.id&&!k.credited))return;tx.update(r,{gxViewClaims:arr,coins:increment(+c.coins||0)});});
+    say("🎬 Views reward: +"+c.coins+" coins!");notifySelf("🎬 Video Views Reward","আপনার video claim approve হয়েছে: +"+c.coins+" coins!");}catch(e){console.warn(e);}}}
+}
+/* ===== Commission engine: 3-level auto commission from team earnings ===== */
+async function processTeam(){
+  if(processing||!me)return;processing=true;
+  try{
+    if(!ud.gxCommBaseStarted){const nb={};team.forEach(m=>{nb[m.id]=+m.totalEarnings||0;});await updateDoc(myRef(),{gxCommBase:nb,gxCommBaseStarted:1}).catch(()=>{});processing=false;return;}
+    const base={...(ud.gxCommBase||{})},firstPaid={...(ud.gxFirstPaid||{})};
+    let commDue=0,firstDue=0,newBase={...base},newFirst={...firstPaid},topName="",topAmt=0;
+    for(const m of team){const idx=(m.upline||[]).indexOf(me.uid);if(idx<0||idx>2)continue;
+      const earned=+m.totalEarnings||0,b=+base[m.id]||0;
+      if(earned>b){const due=(earned-b)*CFG.rates[idx];commDue+=due;newBase[m.id]=earned;if(due>topAmt){topAmt=due;topName=m.name||"Member";}}
+      if(idx===0&&(+m.tasksDone||0)>=1&&!firstPaid[m.id]){firstDue+=CFG.firstTaskBonus;newFirst[m.id]=1;}}
+    commDue=Math.floor(commDue*100)/100;
+    if(commDue>0||firstDue>0){
+      await runTransaction(db,async tx=>{const r=myRef(),s=await tx.get(r),d=s.data()||{};
+        const b2=d.gxCommBase||{},f2=d.gxFirstPaid||{};let cd=0,fd=0;const nb={...b2},nf={...f2};
+        for(const m of team){const idx=(m.upline||[]).indexOf(me.uid);if(idx<0||idx>2)continue;const earned=+m.totalEarnings||0,b=+b2[m.id]||0;
+          if(earned>b){cd+=(earned-b)*CFG.rates[idx];nb[m.id]=earned;}
+          if(idx===0&&(+m.tasksDone||0)>=1&&!f2[m.id]){fd+=CFG.firstTaskBonus;nf[m.id]=1;}}
+        cd=Math.floor(cd*100)/100;if(cd<=0&&fd<=0)return;
+        const upd={gxCommBase:nb,gxFirstPaid:nf};
+        if(cd>0){upd.balance=increment(cd);upd.referralEarnings=increment(cd);upd.todayEarning=increment(cd);upd.todayEarningDate=today();}
+        if(fd>0)upd.coins=increment(fd);
+        tx.update(r,upd);commDue=cd;firstDue=fd;});
+      if(commDue>0){const msg=`💰 Commission! ${topName} এর earning থেকে ৳${commDue.toFixed(2)} পেয়েছেন!`;say(msg);notifySelf("💰 Referral Commission",msg);pushNotif("💰 Commission পেয়েছেন!",msg);}
+      if(firstDue>0)say("🤝 Referral first-task bonus: +"+firstDue+" coins!");
+    } else if(JSON.stringify(newBase)!==JSON.stringify(base)){await updateDoc(myRef(),{gxCommBase:newBase}).catch(()=>{});}
+  }catch(e){console.warn("commission engine",e);}
+  processing=false;
+}
+
+/* ===== NS PRIME Growth Pack: course buy/sell, coin hub, notifications, admin, bootstrap (part 4) ===== */
+function renderHomeSoon(){try{renderHome();}catch(e){}}
+function renderReferSoon(){try{renderRefer();}catch(e){}}
+const COURSES=[{id:"web-development",title:"Full Stack Web Development",price:4999,icon:"💻"},{id:"graphic-design",title:"Graphic Design Masterclass",price:3499,icon:"🎨"},{id:"digital-marketing",title:"Digital Marketing & SEO",price:3999,icon:"📈"},{id:"video-editing",title:"Professional Video Editing",price:2999,icon:"🎬"}];
+function renderWalletX(){
+  const sec=$("sec-wallet");if(!sec)return;
+  const coins=+ud.coins||0;
+  const html=`<div class="gx-card"><div class="gx-title"><h3>🪙 Coin Hub</h3><span class="badge badge-em">100 coin = ৳1</span></div>
+  <div class="gx-big" style="text-align:center">${coins.toLocaleString()} <span style="font-size:.85rem;color:var(--tx2)">coins ≈ ৳${(coins/100).toFixed(2)}</span></div>
+  <p class="gx-sub" style="margin-top:6px">Coin পাবেন: Daily Spin • Quiz • Scratch • Mission • Referral bonus থেকে। খরচ: Course discount • Extra Spin • Convert করে bKash টাকা!</p>
+  <div class="gx-grid" style="margin-top:10px">
+  <button class="gx-btn" onclick="window.gxBuySpin()">🎡 Extra Spin — 50 coin</button>
+  <button class="gx-btn gold" onclick="window.gxGoCourses()">🎓 Coin দিয়ে Course</button></div>
+  ${("Notification"in window&&Notification.permission!=="granted")?`<button class="gx-btn ghost" style="width:100%;margin-top:9px" onclick="window.gxEnablePush()">🔔 Push Notification চালু করুন — নতুন task/commission এর খবর পান</button>`:""}
+  </div>`;
+  insertAfterTitle("sec-wallet",mk("gx-wallet-x",html));
+}
+window.gxGoCourses=()=>{if(window.navigate)navigate("affiliate");setTimeout(()=>{const e=$("gx-courses");if(e)e.scrollIntoView({behavior:"smooth"});},350);};
+function renderCourses(){
+  const sec=$("sec-affiliate");if(!sec)return;
+  const rows=COURSES.map(c=>{const coinPart=Math.floor(c.price*0.2);return `<div class="gx-row"><span style="font-size:.85rem"><b>${c.icon} ${esc(c.title)}</b><br><small style="color:var(--tx2)">Course fee ৳${c.price.toLocaleString()} • Coin দিয়ে সর্বোচ্চ ৳${coinPart} ছাড়</small></span><span style="display:flex;gap:6px;flex-wrap:wrap"><button class="gx-btn gold" onclick="window.gxBuyCourse('${c.id}')">Buy Now</button><button class="gx-btn" onclick="window.gxSellCourse()">Sell করে ৳500</button></span></div>`}).join("");
+  const owned=(ud.gxOrders||[]).map(o=>`<div class="gx-row"><span>✅ ${esc(o.title||"Course")}</span><b style="color:var(--em)">৳${(+o.paid||0).toFixed(0)} paid</b></div>`).join("");
+  const el=mk("gx-courses",`<div class="gx-card gold"><div class="gx-title"><h3>🎓 Course Buy & Sell</h3><span class="badge badge-gold">NS IT Academy</span></div>
+  <p class="gx-sub">নিজে course কিনুন balance + coin দিয়ে — অথবা অন্যকে ভর্তি করিয়ে প্রতি sale এ <b style="color:var(--tx)">৳500 commission</b> নিন!</p>${rows}${owned?`<h4 style="margin:12px 0 4px;font-size:.85rem">আমার কেনা course</h4>${owned}`:""}</div>`);
+  const old=$("gx-courses");if(old)old.remove();sec.append(el);
+}
+window.gxSellCourse=()=>{say("Buyer এর তথ্য Affiliate Hub এর 'Submit buyer lead' থেকে পাঠান — sale verify হলেই ৳500 commission!");if(window.navigate)navigate("affiliate");};
+window.gxBuyCourse=async(id)=>{const c=COURSES.find(k=>k.id===id);if(!c)return;
+  if(!confirm(`${c.title}\nদাম: ৳${c.price}\nCoin ছাড়সহ আপনার balance থেকে কাটা হবে। কিনতে চান?`))return;
+  try{let paidInfo=null;
+    await runTransaction(db,async tx=>{const r=myRef(),s=await tx.get(r),d=s.data()||{};
+      if((d.gxOrders||[]).some(o=>o.courseId===id))throw new Error("এই course আগেই কিনেছেন!");
+      const maxCoinTaka=Math.floor(c.price*0.2);const useCoins=Math.min(+d.coins||0,maxCoinTaka*100);
+      const coinTaka=useCoins/100,takaPart=+(c.price-coinTaka).toFixed(2);
+      if((+d.balance||0)<takaPart)throw new Error(`Balance কম! দরকার ৳${takaPart} (coin ছাড়ের পর), আছে ৳${(+d.balance||0).toFixed(2)}`);
+      const order={courseId:id,title:c.title,paid:takaPart,coinUsed:useCoins,date:today(),status:"pending"};
+      tx.update(r,{balance:increment(-takaPart),coins:increment(-useCoins),gxOrders:[...(d.gxOrders||[]),order]});paidInfo=order;});
+    try{await addDoc(collection(db,"course_orders"),{userId:me.uid,userName:ud.name||"Member",courseId:id,title:c.title,paid:paidInfo.paid,coinUsed:paidInfo.coinUsed,status:"pending",createdAt:serverTimestamp()});}catch(e){}
+    say("🎉 Course কেনা হয়েছে! Academy শীঘ্রই যোগাযোগ করবে।");notifySelf("🎓 Course Purchased",c.title+" — ৳"+paidInfo.paid+" paid. Academy যোগাযোগ করবে।");renderCourses();
+  }catch(e){say(e.message,"err");}};
+window.gxEnablePush=async()=>{if(!("Notification"in window)){say("এই browser এ push হয় না","err");return;}
+  const p=await Notification.requestPermission();if(p==="granted"){say("🔔 Push চালু হয়েছে!");pushNotif("NS PRIME","Push notification চালু! নতুন task আসলেই জানতে পারবেন।");renderWalletX();}else say("Permission দেননি","err");};
+function watchLive(){
+  let taskIds=null;
+  try{onSnapshot(collection(db,"tasks"),snap=>{const ids=new Set();snap.forEach(d=>ids.add(d.id));
+    if(taskIds){snap.forEach(d=>{if(!taskIds.has(d.id)){const t=d.data();pushNotif("🆕 নতুন Task!",t.title||"নতুন earning task এসেছে — এখনই করুন!");}});}
+    taskIds=ids;},()=>{});}catch(e){}
+  let annIds=null;
+  try{onSnapshot(collection(db,"announcements"),snap=>{const ids=new Set();snap.forEach(d=>ids.add(d.id));
+    if(annIds){snap.forEach(d=>{if(!annIds.has(d.id)){const a=d.data();pushNotif("📢 "+(a.title||"Announcement"),a.body||a.message||"");say("📢 "+(a.title||"নতুন announcement"));}});}
+    annIds=ids;},()=>{});}catch(e){}
+}
+/* ===== Admin extras ===== */
+async function initAdmin(){
+  if(!(ud.role==="admin"||ud.isAdmin===true))return;
+  let tries=0;const iv=setInterval(async()=>{
+    tries++;const sheet=document.querySelector("#nsp-admin-panel .nsp-admin-sheet");
+    if(!sheet){if(tries>20)clearInterval(iv);return;}
+    clearInterval(iv);if($("gx-admin-box"))return;
+    const box=document.createElement("div");box.id="gx-admin-box";box.className="nsp-admin-box";box.style.marginTop="11px";
+    box.innerHTML=`<h3>🚀 Growth Pack Admin</h3><div id="gx-admin-claims"><small>Loading view claims…</small></div>
+    <div id="gx-admin-orders" style="margin-top:10px"><small>Loading course orders…</small></div>
+    <div style="margin-top:12px"><b style="font-size:.8rem">🎁 Prize / Bonus পাঠান</b>
+    <input class="gx-input" id="gx-aw-code" placeholder="User referral code (e.g. USR1234)">
+    <input class="gx-input" id="gx-aw-coins" type="number" placeholder="Coins">
+    <button class="gx-btn gold" style="width:100%" onclick="window.gxAward()">Send Bonus</button></div>`;
+    sheet.append(box);loadAdminClaims();loadAdminOrders();
+  },800);
+}
+async function loadAdminClaims(){
+  const el=$("gx-admin-claims");if(!el)return;
+  try{const s=await getDocs(query(collection(db,"reel_view_claims"),where("status","==","pending"),limit(30)));
+    if(s.empty){el.innerHTML="<small>কোনো pending video claim নেই।</small>";return;}
+    el.innerHTML="<b style='font-size:.8rem'>🎬 Pending Video Claims</b>"+s.docs.map(d=>{const c=d.data();return `<div class="gx-admin-row" style="display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--bd);font-size:.75rem"><span>${esc(c.userName||"")} · ${(+c.views||0).toLocaleString()} views · +${+c.coins||0}c<br><a href="${esc(c.link||"#")}" target="_blank" rel="noopener" style="color:var(--bl)">video দেখুন</a></span><span><button class="gx-btn" onclick="window.gxClaimAct('${d.id}','approved')">Approve</button> <button class="gx-btn ghost" onclick="window.gxClaimAct('${d.id}','rejected')">Reject</button></span></div>`}).join("");
+  }catch(e){el.innerHTML="<small>Claims load হয়নি (rules)। User এর নিজের list থেকে check করুন।</small>";}
+}
+window.gxClaimAct=async(cid,status)=>{
+  try{const cref=doc(db,"reel_view_claims",cid);const cs=await getDoc(cref);if(!cs.exists())throw new Error("Claim নেই");const c=cs.data();
+    await updateDoc(cref,{status});
+    try{const uref=doc(db,"users",c.userId);const us=await getDoc(uref);const arr=(us.data()?.gxViewClaims||[]).map(k=>(String(k.link)===String(c.link)&&k.status==="pending")?{...k,status}:k);await updateDoc(uref,{gxViewClaims:arr});}catch(e){}
+    say("Claim "+status+" ✅");loadAdminClaims();
+  }catch(e){say(e.message,"err");}};
+async function loadAdminOrders(){
+  const el=$("gx-admin-orders");if(!el)return;
+  try{const s=await getDocs(query(collection(db,"course_orders"),where("status","==","pending"),limit(30)));
+    if(s.empty){el.innerHTML="<small>কোনো pending course order নেই।</small>";return;}
+    el.innerHTML="<b style='font-size:.8rem'>🎓 Pending Course Orders</b>"+s.docs.map(d=>{const o=d.data();return `<div style="display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--bd);font-size:.75rem"><span>${esc(o.userName||"")} · ${esc(o.title||"")} · ৳${(+o.paid||0).toFixed(0)}</span><button class="gx-btn" onclick="window.gxOrderDone('${d.id}')">Delivered ✓</button></div>`}).join("");
+  }catch(e){el.innerHTML="<small>Orders load হয়নি।</small>";}
+}
+window.gxOrderDone=async(oid)=>{try{await updateDoc(doc(db,"course_orders",oid),{status:"delivered"});say("Order delivered ✓");loadAdminOrders();}catch(e){say(e.message,"err");}};
+window.gxAward=async()=>{const code=$("gx-aw-code").value.trim().toUpperCase(),coins=parseInt($("gx-aw-coins").value)||0;
+  if(!code||coins<=0){say("Code আর coins দিন","err");return;}
+  try{const s=await getDocs(query(collection(db,"users"),where("referralCode","==",code),limit(1)));if(s.empty)throw new Error("User পাওয়া যায়নি");
+    const uref=s.docs[0].ref;await updateDoc(uref,{coins:increment(coins)});
+    try{await addDoc(collection(db,"notifications"),{userId:s.docs[0].id,title:"🎁 Bonus পেয়েছেন!",body:"Admin আপনাকে "+coins+" coins bonus পাঠিয়েছেন!",read:false,createdAt:Timestamp.now()});}catch(e){}
+    say("Bonus পাঠানো হয়েছে ✅");}catch(e){say(e.message,"err");}};
+/* ===== Bootstrap ===== */
+let lastSig="",claimsSig="",reminded=false;
+onAuthStateChanged(auth,async user=>{
+  unsubs.forEach(u=>{try{u()}catch(e){}});unsubs=[];team=[];teamReady=false;
+  if(!user){me=null;return;}
+  me=user;
+  const u1=onSnapshot(myRef(),async snap=>{
+    if(!snap.exists())return;ud=snap.data()||{};
+    if(!ud.gxJoinBonus)creditOnce("gxJoinBonus","yes",{coins:increment(CFG.joinBonus)},"🎉 Welcome to NS PRIME! Joining bonus +"+CFG.joinBonus+" coins!");
+    if((+ud.tasksDone||0)>=1&&!ud.gxFirstSelf)creditOnce("gxFirstSelf","yes",{coins:increment(CFG.firstTaskBonus)},"✅ প্রথম task bonus +"+CFG.firstTaskBonus+" coins!");
+    watchApprovedClaims();
+    const sig=[ud.balance,ud.coins,ud.tasksDone,ud.teamSize,ud.gxSpinDate,ud.gxQuizDate,ud.gxHappyDate,ud.gxScratchUsed,ud.totalEarnings,ud.totalWithdrawn,ud.referralEarnings,ud.lastWithdrawTime?.toDate?.()?.getTime()||0].join("|");
+    if(sig!==lastSig){lastSig=sig;renderHome();renderRefer();renderWalletX();}
+    const cs=JSON.stringify(ud.gxViewClaims||[]);if(cs!==claimsSig){claimsSig=cs;renderMyClaims();}
+    if(!reminded){reminded=true;const pending=(ud.gxSpinDate!==today())||(ud.gxQuizDate!==today());
+      if(pending)setTimeout(()=>say("🎁 আজকের FREE bonus বাকি আছে — Home এর Daily Bonus Zone দেখুন!"),3500);}
+    initAdmin();
+  },e=>console.warn("gx user",e.code));
+  unsubs.push(u1);
+  try{const u2=onSnapshot(query(collection(db,"users"),where("upline","array-contains",me.uid),limit(200)),snap=>{
+    team=snap.docs.map(d=>({id:d.id,...d.data()}));teamReady=true;renderRefer();setTimeout(processTeam,1200);
+  },e=>console.warn("gx team",e.code));unsubs.push(u2);}catch(e){}
+  watchLive();
+  try{renderTasksX();}catch(e){}
+  try{renderAffiliateX();renderCourses();}catch(e){}
+  setInterval(()=>{try{renderHome();}catch(e){}},60000);
+});
+
+</script>
+<!-- NS PRIME UI v3: calm design + Start Here + Bangla Guide + Onboarding -->
+<style>
+/* --- Landing detail sections --- */
+.lp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;max-width:1100px;margin:0 auto}
+.lp-card{padding:24px 18px;border:1px solid var(--bd);border-radius:18px;background:var(--s2)}
+.lp-card h3{font-size:.95rem;margin-bottom:8px}
+.lp-card p{color:var(--tx2);font-size:.78rem;line-height:1.65}
+.lp-get{display:inline-block;margin-top:13px;color:var(--em);font-size:.75rem;background:var(--emb);border:1px solid var(--embd);padding:6px 10px;border-radius:8px}
+.lp-comm{max-width:1100px;margin:16px auto 0;border:1px solid var(--gdbd);background:linear-gradient(145deg,rgba(245,200,66,.07),var(--s2));border-radius:18px;padding:24px 18px}
+.lp-comm h3{font-size:1rem;margin-bottom:6px}
+.lp-comm p{color:var(--tx2);font-size:.8rem;line-height:1.65}
+.lp-table{margin:14px 0;border:1px solid var(--bd);border-radius:12px;overflow:hidden}
+.lp-tr{display:grid;grid-template-columns:110px 1fr 110px;gap:10px;padding:12px 14px;background:var(--s2);border-top:1px solid var(--bd);font-size:.8rem;align-items:center}
+.lp-tr:first-child{border-top:0}
+.lp-th{background:var(--s3);font-weight:800;color:var(--tx2);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em}
+.lp-pct{font-family:var(--fm);font-weight:800;color:var(--em);font-size:1rem;text-align:right}
+.lp-note{font-size:.78rem;color:var(--tx2)}
+.lp-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.lp-step{display:flex;gap:10px;align-items:flex-start;background:var(--s2);border:1px solid var(--bd);border-radius:12px;padding:13px}
+.lp-step span{flex:none;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--em),#00C882);color:#001A0C;font-weight:900;display:grid;place-items:center;font-size:.8rem}
+.lp-step p{font-size:.75rem;color:var(--tx2);line-height:1.5}
+.lp-step b{color:var(--tx)}
+@media(max-width:780px){.lp-grid{grid-template-columns:1fr}.lp-steps{grid-template-columns:1fr 1fr}.lp-tr{grid-template-columns:84px 1fr 70px}}
+/* --- Calm app design --- */
+.card,.gx-card,.nsp-g-card{border-radius:20px!important;box-shadow:0 4px 18px rgba(0,0,0,.16)}
+.gx-card,.nsp-g-card{background:linear-gradient(145deg,rgba(0,229,160,.05),var(--s2))!important}
+.gx-card.gold{background:linear-gradient(145deg,rgba(245,200,66,.07),var(--s2))!important}
+.btn:not(.btn-sm){min-height:46px}
+.gx-input{font-size:15px!important}
+.sec{padding-left:14px;padding-right:14px}
+.app-page-title h1{font-size:1.35rem;letter-spacing:-.02em}
+.app-page-title p{line-height:1.55}
+/* --- Start Here + quick tiles --- */
+#ui3-start{margin:14px 0}
+.ui3-card{background:var(--bg3);border:1px solid var(--embd);border-radius:20px;padding:18px 16px;box-shadow:0 4px 18px rgba(0,0,0,.16)}
+.ui3-card h3{margin:0 0 4px;font-size:1rem}
+.ui3-sub{font-size:.76rem;color:var(--tx2);line-height:1.6}
+.ui3-step{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--bd)}
+.ui3-step:first-of-type{border-top:0}
+.ui3-ico{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:1.05rem;background:var(--s3);border:1px solid var(--bd2)}
+.ui3-step.done .ui3-ico{background:var(--emb);border-color:var(--embd)}
+.ui3-step b{font-size:.86rem;display:block}
+.ui3-step p{font-size:.73rem;color:var(--tx2);line-height:1.5;margin:2px 0 0}
+.ui3-go{margin-left:auto;flex:none;border:0;border-radius:9px;padding:9px 12px;background:linear-gradient(135deg,var(--em),#00C882);color:#001A0C;font:700 .73rem var(--f);cursor:pointer}
+.ui3-done-badge{margin-left:auto;flex:none;color:var(--em);font-weight:800;font-size:.78rem}
+.ui3-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:14px}
+.ui3-tile{border:1px solid var(--bd);background:var(--s2);border-radius:14px;padding:13px 6px;text-align:center;cursor:pointer;color:var(--tx)}
+.ui3-tile i{font-size:1.15rem;display:block;margin-bottom:6px;color:var(--em)}
+.ui3-tile span{font-size:.68rem;font-weight:700;line-height:1.3;display:block}
+/* --- Help button + modals --- */
+#ui3-help{position:fixed;right:14px;bottom:calc(var(--nav-h) + 76px);z-index:205;border:0;border-radius:100px;padding:11px 15px;background:linear-gradient(135deg,var(--bl),#2563EB);color:#fff;font:800 .76rem var(--f);box-shadow:0 8px 22px rgba(37,99,235,.35);cursor:pointer}
+.ui3-modal{position:fixed;inset:0;z-index:1200;background:rgba(0,0,0,.76);backdrop-filter:blur(5px);display:none;align-items:flex-end;justify-content:center}
+.ui3-modal.open{display:flex}
+.ui3-sheet{width:min(560px,100%);max-height:90vh;overflow:auto;background:var(--bg2);border:1px solid var(--bd2);border-radius:24px 24px 0 0;padding:22px 18px}
+.ui3-sheet h2{margin:0 0 4px;font-size:1.1rem}
+.ui3-acc{border:1px solid var(--bd);border-radius:14px;margin-top:10px;overflow:hidden}
+.ui3-acc-head{width:100%;text-align:left;background:var(--s2);border:0;color:var(--tx);padding:14px;font:800 .86rem var(--f);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.ui3-acc-body{display:none;padding:4px 14px 14px;background:var(--s2)}
+.ui3-acc.open .ui3-acc-body{display:block}
+.ui3-acc-body li{font-size:.79rem;color:var(--tx2);line-height:1.7;margin-left:16px}
+.ui3-acc-body b{color:var(--tx)}
+.ui3-ob{text-align:center;padding:8px 4px}
+.ui3-ob .big{font-size:2.6rem}
+.ui3-ob h3{margin:10px 0 6px;font-size:1.05rem}
+.ui3-ob p{font-size:.82rem;color:var(--tx2);line-height:1.7;max-width:340px;margin:0 auto}
+.ui3-dots{display:flex;gap:6px;justify-content:center;margin:16px 0}
+.ui3-dots i{width:8px;height:8px;border-radius:50%;background:var(--s3)}
+.ui3-dots i.on{background:var(--em)}
+</style>
+<button id="ui3-help" onclick="window.ui3Guide()">❓ গাইড</button>
+<div class="ui3-modal" id="ui3-guide-modal"><div class="ui3-sheet">
+<h2>📖 NS PRIME গাইড</h2><p class="ui3-sub">সহজ বাংলায় সব নির্দেশনা — যেটা জানতে চান সেটায় চাপ দিন।</p>
+<div id="ui3-guide-body"></div>
+<button class="gx-btn ghost" style="width:100%;padding:12px;margin-top:14px" onclick="document.getElementById('ui3-guide-modal').classList.remove('open')">বন্ধ করুন</button>
+</div></div>
+<div class="ui3-modal" id="ui3-ob-modal"><div class="ui3-sheet"><div class="ui3-ob" id="ui3-ob-body"></div></div></div>
+<script type="module">
+import{initializeApp,getApps}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-app.js";
+import{getAuth,onAuthStateChanged}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-auth.js";
+import{getFirestore,doc,onSnapshot}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore.js";
+const app3=getApps()[0]||initializeApp({apiKey:"AIzaSyCU2RfLeclEyyxzEActtl5ks1P_NPvATOE",authDomain:"ns-prime-d7ca5.firebaseapp.com",projectId:"ns-prime-d7ca5",storageBucket:"ns-prime-d7ca5.firebasestorage.app",messagingSenderId:"172231719671",appId:"1:172231719671:web:3dafc0ace7b44fbe0071f2"});
+const auth3=getAuth(app3),db3=getFirestore(app3);
+const G3=id=>document.getElementById(id);
+/* Start Here stepper */
+function renderStart(ud){
+  const sec=G3("sec-home");if(!sec)return;
+  const steps=[
+    {ico:"✅",t:"Account তৈরি",p:"আপনার account ready — স্বাগতম!",done:true,btn:"",go:""},
+    {ico:"🎯",t:"প্রথম Task করুন",p:"Tasks পেজ থেকে একটা সহজ কাজ শেষ করুন",done:(+ud.tasksDone||0)>=1,btn:"Task দেখুন",go:"tasks"},
+    {ico:"🪙",t:"প্রথম আয় করুন",p:"Coin জমিয়ে Wallet থেকে টাকায় convert করুন",done:(+ud.totalEarnings||0)>0,btn:"Wallet যান",go:"wallet"},
+    {ico:"💸",t:"প্রথম ৳10 তুলুন",p:"Balance ৳10 হলেই bKash এ withdraw করুন",done:(+ud.totalWithdrawn||0)>0||!!ud.lastWithdrawTime,btn:"Withdraw",go:"wallet"}];
+  const doneCount=steps.filter(s=>s.done).length;
+  const el=document.createElement("div");el.id="ui3-start";
+  el.innerHTML=`<div class="ui3-card"><h3>🚀 Start Here — নতুনদের জন্য</h3><p class="ui3-sub">${doneCount===4?"🎉 অভিনন্দন! আপনি সব ধাপ শেষ করেছেন — এখন আয় বাড়াতে Refer করুন!":"মাত্র ৪টা ধাপ — একে একে শেষ করুন, প্রথম টাকা তোলা পর্যন্ত সব শিখে যাবেন। ("+doneCount+"/4 শেষ)"}</p>
+  ${steps.map(s=>`<div class="ui3-step${s.done?" done":""}"><div class="ui3-ico">${s.done?"✓":s.ico}</div><div><b>${s.t}</b><p>${s.p}</p></div>${s.done?`<span class="ui3-done-badge">শেষ ✓</span>`:`<button class="ui3-go" onclick="navigate('${s.go}')">${s.btn}</button>`}</div>`).join("")}
+  <div class="ui3-tiles">
+    <div class="ui3-tile" onclick="navigate('tasks')"><i class="fas fa-list-check"></i><span>কাজ করুন</span></div>
+    <div class="ui3-tile" onclick="window.gxOpenSpin&&window.gxOpenSpin()"><i class="fas fa-gift"></i><span>ফ্রি বোনাস</span></div>
+    <div class="ui3-tile" onclick="navigate('refer')"><i class="fas fa-users"></i><span>বন্ধু আনুন</span></div>
+    <div class="ui3-tile" onclick="navigate('wallet')"><i class="fas fa-wallet"></i><span>টাকা তুলুন</span></div>
+  </div></div>`;
+  const old=G3("ui3-start");if(old)old.remove();
+  const t=sec.querySelector(".app-page-title");if(t)t.after(el);else sec.prepend(el);
+}
+onAuthStateChanged(auth3,user=>{
+  if(!user)return;
+  onSnapshot(doc(db3,"users",user.uid),snap=>{if(snap.exists())renderStart(snap.data()||{});},()=>{});
+  
+});
+</script>
+
+<script>
+/* UI v3 classic script: Guide + Onboarding (Firebase-independent) */
+(function(){
+const GUIDE=[
+["🚀 কিভাবে আয় শুরু করবেন",["Home পেজের <b>Start Here</b> ধাপগুলো একে একে শেষ করুন।","<b>Tasks</b> পেজে যান → পছন্দের কাজ বেছে নিন → নির্দেশনা মতো কাজ করে submit করুন।","Admin check করে coin দিলে notification পাবেন।","প্রতিদিন <b>Daily Bonus Zone</b> থেকে ফ্রি Spin আর Quiz খেলুন — কাজ ছাড়াই coin!"]],
+["🪙 Coin ও টাকায় নেওয়া",["সব আয়ের প্রথম রূপ হলো <b>coin</b>। Rate: <b>100 coin = ৳1</b>।","<b>Wallet</b> পেজে গিয়ে coin এর পরিমাণ লিখে Convert চাপুন — সাথে সাথে balance এ টাকা জমা হবে।","কমপক্ষে 100 coin হলে convert করা যায়।"]],
+["💸 টাকা তোলা (Withdraw)",["Wallet এ আপনার <b>bKash নম্বর সেভ</b> করুন (একবারই)।","Balance <b>৳10</b> হলেই <b>Request ৳10</b> বাটনে চাপুন — প্রতিদিন একবার তোলা যায়।","পুরো balance একসাথে তুলতে পারবেন প্রতি মাসের <b>6 ও 20 তারিখে</b>।","Request এর status Wallet এই দেখতে পাবেন — Paid মানে টাকা পাঠানো হয়েছে।"]],
+["👥 Referral — বেশি আয়ের রহস্য",["<b>Refer</b> পেজে আপনার code আর link আছে। বন্ধুদের পাঠান।","বন্ধু আপনার code দিয়ে join করলে সে আপনার <b>Level 1</b> টিম। তার বন্ধুরা Level 2, তার পরেররা Level 3।","টিমের কেউ আয় করলেই আপনি commission পাবেন: <b>L1 = 10%, L2 = 5%, L3 = 2%</b> — অটোমেটিক balance এ, notification সহ।","Refer পেজের <b>Share Pack</b> থেকে ready-made পোস্ট copy করে Facebook/WhatsApp এ দিন — এটাই সবচেয়ে সহজ marketing।","10, 50, 100 referral এ বড় milestone bonus আছে!"]],
+["🎬 Video বানিয়ে আয়",["NS PRIME নিয়ে ছোট video বানান (TikTok/Facebook/YouTube)।","<b>Tasks</b> পেজের <b>Video Views Reward</b> অংশে video link আর views সংখ্যা submit করুন।","Admin check করে approve করলেই — <b>প্রতি 1,000 views = 50 coin</b>।"]],
+["🎓 Course কিনুন / বিক্রি করুন",["<b>Affiliate</b> পেজে NS IT Academy র course গুলো আছে।","নিজে কিনলে balance + coin দিয়ে দাম দিতে পারবেন (coin এ 20% পর্যন্ত ছাড়)।","অন্যকে ভর্তি করালে প্রতি sale এ <b>৳500 পর্যন্ত commission</b> — buyer এর তথ্য 'Submit buyer lead' থেকে পাঠান।"]],
+["🆘 সমস্যা হলে",["প্রথমে এই গাইডটা আবার দেখুন — বেশিরভাগ উত্তর এখানেই আছে।","তবু সমস্যা থাকলে <b>Support</b> পেজ থেকে ticket পাঠান বা Live Chat করুন।","Withdraw দেরি হলে Wallet এ status দেখুন — Pending মানে অপেক্ষা করুন, Rejected হলে Support এ জানান।"]]];
+const body=document.getElementById("ui3-guide-body");
+if(body)body.innerHTML=GUIDE.map((s,i)=>`<div class="ui3-acc${i===0?" open":""}"><button class="ui3-acc-head" onclick="window.ui3Acc(this)">${s[0]}<span>▾</span></button><div class="ui3-acc-body"><ul>${s[1].map(x=>`<li>${x}</li>`).join("")}</ul></div></div>`).join("");
+window.ui3Acc=function(btn){const a=btn.parentElement;const was=a.classList.contains("open");document.querySelectorAll(".ui3-acc").forEach(x=>x.classList.remove("open"));if(!was)a.classList.add("open");};
+window.ui3Guide=function(){document.getElementById("ui3-guide-modal").classList.add("open");};
+const gm=document.getElementById("ui3-guide-modal");
+if(gm)gm.addEventListener("click",e=>{if(e.target===gm)gm.classList.remove("open");});
+
+})();
+</script>
+
+<!-- NS PRIME v6: CPM Link Earnings + subtle animations (original theme kept) -->
+<style>
+#cpm-card{margin:14px 0}
+.cpm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+@media(max-width:520px){.cpm-grid{grid-template-columns:1fr 1fr}}
+@keyframes nspPageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.sec.active{animation:nspPageIn .35s ease both}
+@keyframes nspUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sec.active>*{animation:nspUp .45s ease both}
+.sec.active>*:nth-child(2){animation-delay:.05s}.sec.active>*:nth-child(3){animation-delay:.1s}
+.sec.active>*:nth-child(4){animation-delay:.15s}.sec.active>*:nth-child(5){animation-delay:.2s}
+.nsp-reveal{opacity:0;transform:translateY(20px);transition:opacity .55s ease,transform .55s ease}
+.nsp-reveal.nsp-in{opacity:1;transform:none}
+.btn,.gx-btn,.ui3-tile{transition:transform .15s ease}
+.btn:active,.gx-btn:active,.ui3-tile:active{transform:scale(.965)}
+.gx-prog b{position:relative;overflow:hidden}
+.gx-prog b::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);animation:nspShine 2.6s linear infinite}
+@keyframes nspShine{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+</style>
+<script type="module">
+import{initializeApp,getApps}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-app.js";
+import{getAuth,onAuthStateChanged}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-auth.js";
+import{getFirestore,doc,getDoc,setDoc,addDoc,collection,query,where,limit,onSnapshot,getDocs,runTransaction,serverTimestamp,increment,Timestamp}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore.js";
+const app4=getApps()[0]||initializeApp({apiKey:"AIzaSyCU2RfLeclEyyxzEActtl5ks1P_NPvATOE",authDomain:"ns-prime-d7ca5.firebaseapp.com",projectId:"ns-prime-d7ca5",storageBucket:"ns-prime-d7ca5.firebasestorage.app",messagingSenderId:"172231719671",appId:"1:172231719671:web:3dafc0ace7b44fbe0071f2"});
+const auth4=getAuth(app4),db4=getFirestore(app4);
+const $4=id=>document.getElementById(id);
+const say4=(m,t="ok")=>window.toast?window.toast(m,t):alert(m);
+const DAY=()=>new Date().toISOString().slice(0,10);
+const DAILY_CAP=2000;
+let me4=null,ud4={},cpmRate=120,cpmBusy=false,cpmSynced=false;
+/* reveal-on-scroll for landing + cards */
+const io=("IntersectionObserver"in window)?new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("nsp-in");io.unobserve(e.target);}})},{threshold:.08}):null;
+function armReveal(){if(!io)return;document.querySelectorAll(".lp-card,.earning-card,.tour-card,.trust-panel,.lp-comm,.prime-cta").forEach(el=>{if(!el.classList.contains("nsp-reveal")){el.classList.add("nsp-reveal");io.observe(el);}});}
+setTimeout(armReveal,600);setTimeout(armReveal,2500);
+/* ---------- CPM engine ---------- */
+function renderCpm(stats){
+  const host=$4("generated-link-box")?.closest("section")||$4("sec-home");if(!host)return;
+  let card=$4("cpm-card");if(card)card.remove();
+  card=document.createElement("div");card.id="cpm-card";
+  const s=stats||{raw:0,uniq:0,today:0,pending:0,pendingAmt:0};
+  card.innerHTML=`<div class="gx-card"><div class="gx-title"><h3>🔗 Link Earning — CPM System</h3><span class="badge badge-em">৳${cpmRate}/1000</span></div>
+  <div class="cpm-grid">
+    <div class="gx-stat"><b>${s.raw.toLocaleString()}</b><span>মোট Click</span></div>
+    <div class="gx-stat"><b>${s.uniq.toLocaleString()}</b><span>Unique Visitor</span></div>
+    <div class="gx-stat"><b>${s.today.toLocaleString()}</b><span>আজকের Unique</span></div>
+    <div class="gx-stat"><b style="color:var(--gd)">৳${(+ud4.gxLinkEarned||0).toFixed(2)}</b><span>Link থেকে মোট আয়</span></div>
+  </div>
+  <p class="gx-sub">প্রতি <b style="color:var(--tx)">1,000 unique visitor = ৳${cpmRate}</b>। একই visitor এক দিনে একবারই গণনা হয় — তাই হিসাব একদম perfect, fake click এ টাকা আসে না। ${s.pending>0?`এখন <b style="color:var(--em)">${s.pending} unique click</b> এর <b style="color:var(--em)">৳${s.pendingAmt.toFixed(2)}</b> বাকি আছে।`:"সব click এর টাকা balance এ জমা হয়েছে ✓"}</p>
+  <button class="gx-btn" style="width:100%;margin-top:10px" onclick="window.cpmSync(true)">💰 Earning Sync করুন</button></div>`;
+  const anchor=$4("generated-link-box")?.closest(".card")||$4("generated-link-box");
+  if(anchor&&anchor.parentElement)anchor.after(card);else host.prepend(card);
+}
+async function calcClicks(){
+  const snap=await getDocs(query(collection(db4,"smart_link_clicks"),where("userId","==",me4.uid),limit(5000)));
+  const seen=new Set(),perDay={};let raw=0;
+  snap.forEach(d=>{const c=d.data();raw++;const day=c.timestamp?.toDate?c.timestamp.toDate().toISOString().slice(0,10):"old";const k=(c.visitorId||"?")+"|"+day;if(!seen.has(k)){seen.add(k);perDay[day]=(perDay[day]||0)+1;}});
+  let payable=0;Object.values(perDay).forEach(n=>payable+=Math.min(n,DAILY_CAP));
+  return{raw,uniq:seen.size,today:perDay[DAY()]||0,payable};
+}
+window.cpmSync=async(manual)=>{
+  if(cpmBusy||!me4)return;cpmBusy=true;
+  try{
+    const st=await calcClicks();
+    const paidBase=+ud4.gxCpmPaidClicks||0;
+    const unpaid=Math.max(0,st.payable-paidBase);
+    const amt=Math.floor(unpaid*cpmRate/1000*100)/100;
+    renderCpm({raw:st.raw,uniq:st.uniq,today:st.today,pending:unpaid,pendingAmt:amt});
+    if(unpaid>0&&amt>=0.01){
+      await runTransaction(db4,async tx=>{const r=doc(db4,"users",me4.uid),s=await tx.get(r),d=s.data()||{};
+        const base=+d.gxCpmPaidClicks||0;const un=Math.max(0,st.payable-base);const a=Math.floor(un*cpmRate/1000*100)/100;
+        if(un<=0||a<0.01)return;
+        tx.update(r,{gxCpmPaidClicks:st.payable,gxLinkEarned:increment(a),balance:increment(a),totalEarnings:increment(a),todayEarning:increment(a),todayEarningDate:DAY(),rawTodayImpressions:st.today});});
+      say4(`🔗 Link earning: ৳${amt.toFixed(2)} balance এ জমা হয়েছে!`);
+      try{await addDoc(collection(db4,"notifications"),{userId:me4.uid,title:"🔗 Link Earning!",body:`Smart Link থেকে ৳${amt.toFixed(2)} পেয়েছেন (${unpaid} unique clicks × CPM ৳${cpmRate})`,read:false,createdAt:Timestamp.now()});}catch(e){}
+      setTimeout(()=>window.cpmSync(false),400);
+    } else {
+      try{await runTransaction(db4,async tx=>{const r=doc(db4,"users",me4.uid);tx.update(r,{rawTodayImpressions:st.today});});}catch(e){}
+      if(manual)say4("সব click এর হিসাব up-to-date আছে ✓");
+    }
+  }catch(e){console.warn("cpm",e);if(manual)say4("Sync হয়নি — পরে আবার try করুন","err");}
+  cpmBusy=false;
+};
+/* ---------- CPM admin (rate set) ---------- */
+function initCpmAdmin(){
+  if(!(ud4.role==="admin"||ud4.isAdmin===true))return;
+  let tries=0;const iv=setInterval(()=>{
+    tries++;const box=$4("gx-admin-box");if(!box){if(tries>25)clearInterval(iv);return;}
+    clearInterval(iv);if($4("cpm-admin-row"))return;
+    const row=document.createElement("div");row.id="cpm-admin-row";row.style.marginTop="12px";
+    row.innerHTML=`<b style="font-size:.8rem">🔗 Link CPM Rate (৳ / 1000 unique clicks)</b>
+    <input class="gx-input" id="cpm-rate-in" type="number" min="0" value="${cpmRate}">
+    <button class="gx-btn gold" style="width:100%" onclick="window.cpmSetRate()">Save CPM Rate</button>`;
+    box.append(row);
+  },800);
+}
+window.cpmSetRate=async()=>{const v=parseFloat($4("cpm-rate-in").value)||0;if(v<0){say4("সঠিক rate দিন","err");return;}
+  try{await setDoc(doc(db4,"settings","config"),{linkCpm:v},{merge:true});cpmRate=v;say4("CPM rate save হয়েছে: ৳"+v);window.cpmSync(false);}catch(e){say4(e.message,"err");}};
+/* ---------- boot ---------- */
+onSnapshot(doc(db4,"settings","config"),snap=>{if(snap.exists()){const d=snap.data();cpmRate=+d.linkCpm||+d.cpmRate||cpmRate;}},()=>{});
+onAuthStateChanged(auth4,user=>{
+  if(!user)return;me4=user;
+  onSnapshot(doc(db4,"users",user.uid),snap=>{if(!snap.exists())return;ud4=snap.data()||{};initCpmAdmin();
+    if(!cpmSynced){cpmSynced=true;setTimeout(()=>window.cpmSync(false),2500);}},()=>{});
+});
+</script>
+<!-- NS PRIME v7 Viral Pack: Proof Feed + Withdraw Card + District Leaderboard + Lottery -->
+<style>
+#vp-pop{position:fixed;left:14px;bottom:calc(var(--nav-h) + 84px);z-index:204;max-width:290px;background:var(--bg3);border:1px solid var(--embd);border-radius:14px;box-shadow:var(--sh);padding:11px 13px;font-size:.75rem;display:none;cursor:pointer}
+#vp-pop b{color:var(--em)}
+#vp-pop.show{display:block;animation:vpIn .45s ease both}
+@keyframes vpIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.vp-proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;max-width:1100px;margin:0 auto}
+@media(max-width:780px){.vp-proof-grid{grid-template-columns:1fr}}
+.vp-proof{background:var(--s2);border:1px solid var(--bd);border-radius:14px;padding:15px;font-size:.8rem}
+.vp-proof b{color:var(--em)}
+.vp-dist-row{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--bd);font-size:.8rem}
+.vp-dist-row:first-of-type{border-top:0}
+</style>
+<div id="vp-pop"></div>
+<script type="module">
+import{initializeApp,getApps}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-app.js";
+import{getAuth,onAuthStateChanged}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-auth.js";
+import{getFirestore,doc,setDoc,addDoc,updateDoc,collection,query,where,orderBy,limit,onSnapshot,getDocs,serverTimestamp,increment,Timestamp}from"https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore.js";
+const app7=getApps()[0]||initializeApp({apiKey:"AIzaSyCU2RfLeclEyyxzEActtl5ks1P_NPvATOE",authDomain:"ns-prime-d7ca5.firebaseapp.com",projectId:"ns-prime-d7ca5",storageBucket:"ns-prime-d7ca5.firebasestorage.app",messagingSenderId:"172231719671",appId:"1:172231719671:web:3dafc0ace7b44fbe0071f2"});
+const auth7=getAuth(app7),db7=getFirestore(app7);
+const $7=id=>document.getElementById(id);
+const say7=(m,t="ok")=>window.toast?window.toast(m,t):alert(m);
+const maskName=n=>{const p=String(n||"User").trim().split(/\s+/);return p.length>1?p[0]+" "+p[1][0]+".":p[0];};
+const DISTRICTS=["Dhaka","Faridpur","Gazipur","Gopalganj","Kishoreganj","Madaripur","Manikganj","Munshiganj","Narayanganj","Narsingdi","Rajbari","Shariatpur","Tangail","Chattogram","Bandarban","Brahmanbaria","Chandpur","Cumilla","Cox's Bazar","Feni","Khagrachhari","Lakshmipur","Noakhali","Rangamati","Khulna","Bagerhat","Chuadanga","Jashore","Jhenaidah","Kushtia","Magura","Meherpur","Narail","Satkhira","Rajshahi","Bogura","Joypurhat","Naogaon","Natore","Chapainawabganj","Pabna","Sirajganj","Rangpur","Dinajpur","Gaibandha","Kurigram","Lalmonirhat","Nilphamari","Panchagarh","Thakurgaon","Barishal","Barguna","Bhola","Jhalokati","Patuakhali","Pirojpur","Sylhet","Habiganj","Moulvibazar","Sunamganj","Mymensingh","Jamalpur","Netrokona","Sherpur"];
+let me7=null,ud7={},proofs=[],popIdx=0,popTimer=null,proofBaseInit=false;
+/* ---------- 1) PROOF FEED ---------- */
+async function publishProofIfNeeded(){
+  const tw=+ud7.totalWithdrawn||0,base=+ud7.gxProofBase||0;
+  if(!proofBaseInit){proofBaseInit=true;if(tw!==base){try{await updateDoc(doc(db7,"users",me7.uid),{gxProofBase:tw});ud7.gxProofBase=tw;}catch(e){}}return;}
+  if(tw>base){
+    try{await addDoc(collection(db7,"proof_feed"),{userId:me7.uid,name:maskName(ud7.name),district:ud7.district||"Bangladesh",amount:Math.round((tw-base)*100)/100,at:serverTimestamp()});}catch(e){}
+    try{await updateDoc(doc(db7,"users",me7.uid),{gxProofBase:tw});ud7.gxProofBase=tw;}catch(e){}
+  }
+}
+function renderProofWall(){
+  const wall=$7("vp-proof-wall");if(!wall)return;
+  wall.innerHTML=proofs.length?proofs.slice(0,6).map(p=>`<div class="vp-proof">💸 <b>${p.name}</b> (${p.district})<br>মাত্র <b>৳${(+p.amount).toFixed(0)}</b> withdraw করেছেন</div>`).join(""):`<div class="vp-proof">💸 Protidin user ra bKash e taka tulchen — prothom proof gulo ekhanei live asbe!</div>`;
+}
+function cyclePop(){
+  const el=$7("vp-pop");if(!el||!proofs.length||!me7)return;
+  const p=proofs[popIdx%proofs.length];popIdx++;
+  el.innerHTML=`💸 <b>${p.name}</b> (${p.district}) মাত্র <b>৳${(+p.amount).toFixed(0)}</b> তুললেন!`;
+  el.classList.add("show");
+  setTimeout(()=>el.classList.remove("show"),6000);
+}
+$7("vp-pop")?.addEventListener("click",()=>{$7("vp-pop").classList.remove("show");if(popTimer)clearInterval(popTimer);});
+onSnapshot(query(collection(db7,"proof_feed"),orderBy("at","desc"),limit(30)),snap=>{proofs=snap.docs.map(d=>d.data());renderProofWall();},()=>{});
+/* ---------- 2) WITHDRAW SHARE CARD ---------- */
+function insertWalletCard(){
+  const sec=$7("sec-wallet");if(!sec||$7("vp-wd"))return;
+  const el=document.createElement("div");el.id="vp-wd";el.style.margin="14px 0";
+  el.innerHTML=`<div class="gx-card gold"><div class="gx-title"><h3>📤 Withdraw Share Card</h3></div>
+  <p class="gx-sub">Taka tolar por ei card ta Facebook/WhatsApp e share korun — apnar proof dekhlei bondhu ra join korbe, ar apni paben referral commission!</p>
+  <button class="gx-btn gold" style="width:100%" onclick="window.vpWithdrawCard()">🖼️ Amar Withdraw Card Banai</button></div>`;
+  sec.append(el);
+}
+window.vpWithdrawCard=()=>{
+  const tw=+ud7.totalWithdrawn||0,te=+ud7.totalEarnings||0;
+  const cv=document.createElement("canvas");cv.width=cv.height=1080;const x=cv.getContext("2d");
+  const g=x.createLinearGradient(0,0,1080,1080);g.addColorStop(0,"#06231A");g.addColorStop(1,"#0B3D2C");x.fillStyle=g;x.fillRect(0,0,1080,1080);
+  x.strokeStyle="#F5C842";x.lineWidth=6;x.strokeRect(36,36,1008,1008);
+  x.fillStyle="#F5C842";x.font="900 64px Arial";x.textAlign="center";x.fillText("NS PRIME",540,180);
+  x.font="700 34px Arial";x.fillStyle="#9FE8CD";x.fillText("SMART EARNING PLATFORM",540,235);
+  x.font="900 150px Arial";x.fillStyle="#FFFFFF";x.fillText("💸",540,430);
+  x.font="800 54px Arial";x.fillText(maskName(ud7.name),540,540);
+  x.font="700 44px Arial";x.fillStyle="#9FE8CD";
+  x.fillText(tw>0?`আমি মোট ৳${tw.toFixed(0)} withdraw করেছি!`:`আমি মোট ৳${te.toFixed(0)} আয় করেছি!`,540,625);
+  x.font="600 36px Arial";x.fillStyle="#D8F5E8";x.fillText("প্রতিদিন মাত্র ৳10 হলেই bKash এ টাকা!",540,700);
+  x.fillText("আপনিও শুরু করুন আজই — সম্পূর্ণ ফ্রি",540,755);
+  x.font="800 42px Arial";x.fillStyle="#F5C842";x.fillText("Referral Code: "+(ud7.referralCode||ud7.affiliateCode||"NSPRIME"),540,880);
+  x.font="500 28px Arial";x.fillStyle="#7FB8A4";x.fillText(new Date().toLocaleDateString("en-GB")+" • NS PRIME",540,950);
+  const a=document.createElement("a");a.download="ns-prime-withdraw-card.png";a.href=cv.toDataURL("image/png");a.click();
+  say7("Withdraw card download হয়েছে — ekhn share korun! 📤");
+};
+/* ---------- 3) DISTRICT LEADERBOARD ---------- */
+async function renderDistrict(){
+  const host=$7("gx-refer")||$7("sec-refer");if(!host)return;
+  let card=$7("vp-dist");if(card)card.remove();
+  card=document.createElement("div");card.id="vp-dist";card.style.margin="14px 0";
+  let rows=`<p class="gx-sub">ডেটা লোড হচ্ছে…</p>`,distRows="";
+  card.innerHTML=`<div class="gx-card"><div class="gx-title"><h3>🏆 জেলা Leaderboard</h3></div>
+  <label class="gx-label">আপনার জেলা</label>
+  <select class="gx-input" id="vp-dist-sel" onchange="window.vpSetDistrict(this.value)"><option value="">— সিলেক্ট করুন —</option>${DISTRICTS.map(d=>`<option ${ud7.district===d?"selected":""}>${d}</option>`).join("")}</select>
+  <div id="vp-dist-body">${rows}</div></div>`;
+  host.append(card);
+  try{
+    const snap=await getDocs(query(collection(db7,"users"),orderBy("totalEarnings","desc"),limit(200)));
+    const users=snap.docs.map(d=>d.data());
+    const mine=ud7.district;
+    const inMine=users.filter(u=>u.district&&u.district===mine).slice(0,5);
+    const byDist={};users.forEach(u=>{if(u.district)byDist[u.district]=(byDist[u.district]||0)+(+u.totalEarnings||0);});
+    const topDist=Object.entries(byDist).sort((a,b)=>b[1]-a[1]).slice(0,5);
+    $7("vp-dist-body").innerHTML=`
+    ${mine?`<b style="font-size:.82rem">📍 ${mine} এর Top Earner রা</b>${inMine.length?inMine.map((u,i)=>`<div class="vp-dist-row"><span>${["🥇","🥈","🥉","4.","5."][i]} ${maskName(u.name)}</span><b>৳${(+u.totalEarnings||0).toFixed(0)}</b></div>`).join(""):`<p class="gx-sub">${mine} থেকে এখনো কেউ earning শুরু করেনি — আপনিই প্রথম হোন! 👑</p>`}`:`<p class="gx-sub">আগে আপনার জেলা সিলেক্ট করুন — তারপর দেখুন আপনার জেলার top earner কারা!</p>`}
+    <b style="font-size:.82rem;display:block;margin-top:12px">🇧🇩 কোন জেলা এগিয়ে?</b>
+    ${topDist.length?topDist.map((e,i)=>`<div class="vp-dist-row"><span>${i+1}. ${e[0]}</span><b>৳${e[1].toFixed(0)}</b></div>`).join(""):`<p class="gx-sub">এখনো কোনো জেলার ডেটা নেই।</p>`}`;
+  }catch(e){const b=$7("vp-dist-body");if(b)b.innerHTML=`<p class="gx-sub">Leaderboard লোড হয়নি — rules publish হলে আসবে।</p>`;}
+}
+window.vpSetDistrict=async v=>{if(!v||!me7)return;try{await updateDoc(doc(db7,"users",me7.uid),{district:v});ud7.district=v;say7("জেলা save হয়েছে: "+v);renderDistrict();}catch(e){say7("Save হয়নি","err");}};
+/* ---------- 4) WEEKLY REFERRAL LOTTERY ---------- */
+function weekKey(){const d=new Date(),day=(d.getDay()+6)%7;d.setDate(d.getDate()-day);return d.toISOString().slice(0,10);}
+async function renderLottery(lastDraw){
+  const host=$7("gx-refer")||$7("sec-refer");if(!host)return;
+  let card=$7("vp-lottery");if(card)card.remove();
+  card=document.createElement("div");card.id="vp-lottery";card.style.margin="14px 0";
+  const tickets=+ud7.teamSize||0;
+  card.innerHTML=`<div class="gx-card gold"><div class="gx-title"><h3>🎟️ Weekly Referral Lottery</h3><span class="badge badge-gold">Live</span></div>
+  <p class="gx-sub">প্রতি referral = <b style="color:var(--tx)">1 টা lottery ticket</b>। প্রতি সপ্তাহে একজন lucky winner পাবেন <b style="color:var(--tx)">৳100 bonus</b> — যত বেশি referral, তত বেশি জেতার chance!</p>
+  <div class="gx-stats"><div class="gx-stat"><b>${tickets}</b><span>আপনার Ticket</span></div><div class="gx-stat"><b>৳100</b><span>সাপ্তাহিক Prize</span></div></div>
+  ${lastDraw?`<p class="gx-sub" style="margin-top:8px">🎉 গত সপ্তাহের winner: <b style="color:var(--em)">${lastDraw.winnerName}</b> (${lastDraw.winnerDistrict||"Bangladesh"}) — ৳${lastDraw.prize} পেয়েছেন!</p>`:`<p class="gx-sub" style="margin-top:8px">এখনো প্রথম draw হয়নি — এই সপ্তাহেই হতে পারে!</p>`}
+  </div>`;
+  host.append(card);
+}
+async function checkLotteryWin(){
+  try{
+    const snap=await getDocs(query(collection(db7,"lottery_draws"),orderBy("at","desc"),limit(1)));
+    if(snap.empty){renderLottery(null);return;}
+    const draw={id:snap.docs[0].id,...snap.docs[0].data()};
+    renderLottery(draw);
+    if(draw.winnerId===me7.uid&&ud7.gxLotteryClaimed!==draw.id){
+      const prize=+draw.prize||100;
+      await updateDoc(doc(db7,"users",me7.uid),{gxLotteryClaimed:draw.id,balance:increment(prize),totalEarnings:increment(prize)});
+      say7(`🎉 Lottery জিতেছেন! ৳${prize} balance এ জমা হয়েছে!`);
+      try{await addDoc(collection(db7,"notifications"),{userId:me7.uid,title:"🎟️ Lottery Winner!",body:`Weekly Referral Lottery তে আপনি ৳${prize} জিতেছেন! অভিনন্দন!`,read:false,createdAt:Timestamp.now()});}catch(e){}
+    }
+  }catch(e){renderLottery(null);}
+}
+function initLotteryAdmin(){
+  if(!(ud7.role==="admin"||ud7.isAdmin===true))return;
+  let tries=0;const iv=setInterval(()=>{tries++;const box=$7("gx-admin-box");if(!box){if(tries>25)clearInterval(iv);return;}
+    clearInterval(iv);if($7("vp-lottery-admin"))return;
+    const row=document.createElement("div");row.id="vp-lottery-admin";row.style.marginTop="12px";
+    row.innerHTML=`<b style="font-size:.8rem">🎟️ Weekly Lottery Draw (prize ৳100)</b>
+    <button class="gx-btn gold" style="width:100%" onclick="window.vpDrawLottery()">🎲 এই সপ্তাহের Draw করুন</button>`;
+    box.append(row);},800);
+}
+window.vpDrawLottery=async()=>{
+  if(!confirm("Lottery draw করবেন? সবচেয়ে বেশি referral ওয়ালাদের মধ্যে থেকে একজন winner হবে।"))return;
+  try{
+    const snap=await getDocs(query(collection(db7,"users"),orderBy("teamSize","desc"),limit(200)));
+    const pool=[];snap.docs.forEach(d=>{const u=d.data(),t=+u.teamSize||0;for(let i=0;i<t;i++)pool.push({id:d.id,...u});});
+    if(!pool.length){say7("কোনো ticket নেই — কারো referral নেই","err");return;}
+    const win=pool[Math.floor(Math.random()*pool.length)];
+    await addDoc(collection(db7,"lottery_draws"),{week:weekKey(),winnerId:win.id,winnerName:maskName(win.name),winnerDistrict:win.district||"",prize:100,at:serverTimestamp()});
+    say7("🎉 Winner: "+maskName(win.name)+" — সে app খুললেই ৳100 পেয়ে যাবে!");
+  }catch(e){say7(e.message,"err");}
+};
+/* ---------- boot ---------- */
+onAuthStateChanged(auth7,user=>{
+  if(!user)return;me7=user;
+  onSnapshot(doc(db7,"users",user.uid),snap=>{if(!snap.exists())return;ud7=snap.data()||{};
+    publishProofIfNeeded();insertWalletCard();renderDistrict();checkLotteryWin();initLotteryAdmin();
+    if(!popTimer){popTimer=setInterval(cyclePop,20000);setTimeout(cyclePop,5000);}
+  },()=>{});
+});
+</script>
+
 </body>
 </html>
-
 
 
 
